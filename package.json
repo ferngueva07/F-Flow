@@ -1,0 +1,12 @@
+{
+  "name": "f-flow",
+  "version": "1.5.0",
+  "private": true,
+  "description": "Browser-based process intelligence and business analytics",
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "start": "node scripts/serve.cjs",
+    "test": "node scripts/build.cjs && node --test tests/analytics.test.cjs tests/import-workflow.test.cjs"
+  },
+  "engines": { "node": ">=18" }
+}
