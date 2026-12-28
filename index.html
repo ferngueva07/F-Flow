@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="F-Flow process intelligence and business analytics workspace">
+<title>F-Flow | Process intelligence</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23112230'/%3E%3Cpath d='M16 19h32v8H24v9h17v8H24v8h-8z' fill='%2355e4b5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css?v=1.5">
+<script defer src="vendor/sql-wasm.js"></script>
+<script defer src="analytics.js?v=1.5"></script>
+<script defer src="app.js?v=1.5"></script>
+</head>
+<body>
+<div class="app-shell">
+<header class="site-header">
+ <div class="masthead">
+  <a class="brand" href="#home" aria-label="F-Flow home"><span class="brand-mark"><i></i><i></i><i></i></span><span><strong>F<span class="accent">-</span>Flow</strong><small>Process intelligence</small></span></a>
+  <div class="top-actions"><button id="find-case" class="find-case" aria-label="Find cases"><span class="search-lens" aria-hidden="true"></span><span>Find cases</span><kbd>Ctrl K</kbd></button><span class="current-source-label">Active dataset</span><span id="dataset-pill" class="dataset-pill">Demo dataset</span><button class="button primary compact" id="top-upload">＋ Import data</button></div>
+ </div>
+ <nav class="top-tabs" aria-label="F-Flow navigation">
+  <button data-page="home" class="nav-link active">Home</button>
+  <button data-page="overview" class="nav-link">Overview</button>
+  <button data-page="process" class="nav-link">Process analysis</button>
+  <button data-page="data" class="nav-link">Data explorer</button>
+  <button data-page="sql" class="nav-link">SQL workspace</button>
+  <button data-page="simulation" class="nav-link">What-if simulator</button>
+  <button data-page="reports" class="nav-link">Business report</button>
+ </nav>
+ <span id="crumb" class="sr-only" aria-live="polite">Home</span>
+</header>
+<main>
+ <div id="content" class="content" aria-live="polite"></div>
+</main>
+<footer class="site-footer"><span><strong>F-Flow</strong> · Release 1.5</span><span>Data stays in this browser.</span></footer>
+</div>
+<dialog id="import-dialog" class="import-dialog" aria-labelledby="import-title" aria-describedby="import-description">
+ <div class="import-head"><div><h2 id="import-title">Import event log</h2><p id="import-description">Validate a file before analyzing it in F-Flow.</p></div><button type="button" id="import-close" class="icon-button" aria-label="Close import dialog">×</button></div>
+ <div id="import-body" class="import-body"></div>
+ <input id="file-input" type="file" accept=".csv,.xlsx,.json" hidden>
+</dialog>
+<dialog id="case-dialog" class="case-dialog" aria-labelledby="case-dialog-title">
+ <div class="drawer-header"><div><h2 id="case-dialog-title">Case explorer</h2><p id="case-dialog-scope"></p></div><button id="case-dialog-close" class="icon-button drawer-close" aria-label="Close case explorer">×</button></div>
+ <div id="case-dialog-body" class="drawer-body"></div>
+</dialog>
+<div id="toast" role="status" class="toast" hidden></div>
+</body>
+</html>

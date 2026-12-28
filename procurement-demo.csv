@@ -1,0 +1,1387 @@
+case_id,activity,timestamp,department,duration_minutes,cost,status
+REQ-1001,Request submitted,2026-10-05T11:43:00.000Z,Finance,29,17.4,completed
+REQ-1001,Manager review,2026-10-05T20:27:00.000Z,Finance,44,26.4,completed
+REQ-1001,Finance approval,2026-10-07T02:36:00.000Z,Finance,42,25.2,completed
+REQ-1001,Fulfillment,2026-10-07T11:34:00.000Z,Finance,175,122.5,completed
+REQ-1001,Closed,2026-10-07T12:39:00.000Z,Finance,18,10.8,completed
+REQ-1002,Request submitted,2026-10-05T18:52:00.000Z,Operations,29,17.4,completed
+REQ-1002,Manager review,2026-10-06T08:13:00.000Z,Operations,52,31.2,completed
+REQ-1002,Finance approval,2026-10-06T20:30:00.000Z,Operations,50,30,completed
+REQ-1002,Fulfillment,2026-10-07T03:34:00.000Z,Operations,118,82.6,completed
+REQ-1002,Closed,2026-10-07T05:23:00.000Z,Operations,13,7.8,completed
+REQ-1003,Request submitted,2026-10-05T22:16:00.000Z,IT,31,18.6,completed
+REQ-1003,Manager review,2026-10-07T00:13:00.000Z,IT,34,20.4,completed
+REQ-1003,Finance approval,2026-10-07T05:05:00.000Z,IT,21,12.6,completed
+REQ-1003,Fulfillment,2026-10-07T13:30:00.000Z,IT,80,56,completed
+REQ-1003,Closed,2026-10-07T14:02:00.000Z,IT,13,7.8,completed
+REQ-1004,Request submitted,2026-10-06T02:35:00.000Z,Procurement,42,25.2,completed
+REQ-1004,Manager review,2026-10-06T08:32:00.000Z,Procurement,32,19.2,completed
+REQ-1004,Finance approval,2026-10-07T02:49:00.000Z,Procurement,43,25.8,completed
+REQ-1004,Fulfillment,2026-10-07T07:19:00.000Z,Procurement,147,102.9,completed
+REQ-1004,Closed,2026-10-07T07:46:00.000Z,Procurement,16,9.6,completed
+REQ-1005,Request submitted,2026-10-06T12:33:00.000Z,Finance,41,24.6,completed
+REQ-1005,Manager review,2026-10-06T17:29:00.000Z,Finance,55,33,completed
+REQ-1005,Finance approval,2026-10-06T23:52:00.000Z,Finance,24,14.4,cancelled
+REQ-1006,Request submitted,2026-10-06T14:47:00.000Z,Operations,23,13.8,completed
+REQ-1006,Manager review,2026-10-07T01:10:00.000Z,Operations,39,23.4,completed
+REQ-1006,Finance approval,2026-10-08T03:44:00.000Z,Operations,47,28.2,completed
+REQ-1006,Fulfillment,2026-10-08T13:40:00.000Z,Operations,176,123.2,completed
+REQ-1006,Closed,2026-10-08T14:42:00.000Z,Operations,12,7.2,completed
+REQ-1007,Request submitted,2026-10-06T21:57:00.000Z,IT,38,22.8,completed
+REQ-1007,Manager review,2026-10-07T17:07:00.000Z,IT,47,28.2,completed
+REQ-1007,Finance approval,2026-10-08T07:09:00.000Z,IT,30,18,completed
+REQ-1007,Fulfillment,2026-10-08T14:30:00.000Z,IT,165,115.5,completed
+REQ-1007,Closed,2026-10-08T16:07:00.000Z,IT,9,5.4,completed
+REQ-1008,Request submitted,2026-10-06T20:18:00.000Z,Procurement,22,13.2,completed
+REQ-1008,Manager review,2026-10-07T04:36:00.000Z,Procurement,44,26.4,completed
+REQ-1008,Finance approval,2026-10-08T11:05:00.000Z,Procurement,42,25.2,completed
+REQ-1008,Fulfillment,2026-10-08T17:54:00.000Z,Procurement,206,144.2,completed
+REQ-1008,Closed,2026-10-08T18:23:00.000Z,Procurement,17,10.2,completed
+REQ-1009,Request submitted,2026-10-07T05:03:00.000Z,Finance,31,18.6,completed
+REQ-1009,Manager review,2026-10-07T23:09:00.000Z,Finance,27,16.2,completed
+REQ-1009,Finance approval,2026-10-09T05:21:00.000Z,Finance,37,22.2,completed
+REQ-1009,Fulfillment,2026-10-09T13:12:00.000Z,Finance,225,157.5,completed
+REQ-1009,Closed,2026-10-09T14:23:00.000Z,Finance,17,10.2,completed
+REQ-1010,Request submitted,2026-10-07T05:04:00.000Z,Operations,37,22.2,completed
+REQ-1010,Manager review,2026-10-07T20:34:00.000Z,Operations,27,16.2,completed
+REQ-1010,Finance approval,2026-10-10T01:07:00.000Z,Operations,54,32.4,completed
+REQ-1010,Manager review,2026-10-10T06:23:00.000Z,Operations,25,15,completed
+REQ-1010,Finance approval,2026-10-10T14:57:00.000Z,Operations,30,18,completed
+REQ-1010,Fulfillment,2026-10-10T17:58:00.000Z,Operations,86,60.2,completed
+REQ-1010,Closed,2026-10-10T18:49:00.000Z,Operations,14,8.4,completed
+REQ-1011,Request submitted,2026-10-07T11:18:00.000Z,IT,37,22.2,completed
+REQ-1011,Manager review,2026-10-08T06:56:00.000Z,IT,52,31.2,completed
+REQ-1011,Finance approval,2026-10-09T12:33:00.000Z,IT,34,20.4,completed
+REQ-1011,Fulfillment,2026-10-09T21:35:00.000Z,IT,193,135.1,completed
+REQ-1011,Closed,2026-10-09T21:58:00.000Z,IT,9,5.4,completed
+REQ-1012,Request submitted,2026-10-07T14:16:00.000Z,Procurement,26,15.6,completed
+REQ-1012,Manager review,2026-10-07T23:47:00.000Z,Procurement,35,21,completed
+REQ-1012,Finance approval,2026-10-09T12:57:00.000Z,Procurement,32,19.2,completed
+REQ-1012,Fulfillment,2026-10-09T16:02:00.000Z,Procurement,115,80.5,completed
+REQ-1012,Closed,2026-10-09T16:18:00.000Z,Procurement,8,4.8,completed
+REQ-1013,Request submitted,2026-10-08T01:29:00.000Z,Finance,22,13.2,completed
+REQ-1013,Manager review,2026-10-08T15:56:00.000Z,Finance,37,22.2,completed
+REQ-1013,Finance approval,2026-10-09T11:09:00.000Z,Finance,32,19.2,completed
+REQ-1013,Fulfillment,2026-10-09T15:44:00.000Z,Finance,142,99.4,completed
+REQ-1013,Closed,2026-10-09T16:26:00.000Z,Finance,8,4.8,completed
+REQ-1014,Request submitted,2026-10-07T23:10:00.000Z,Operations,25,15,completed
+REQ-1014,Manager review,2026-10-08T09:12:00.000Z,Operations,48,28.8,completed
+REQ-1014,Finance approval,2026-10-09T20:16:00.000Z,Operations,21,12.6,completed
+REQ-1014,Fulfillment,2026-10-10T01:17:00.000Z,Operations,132,92.4,completed
+REQ-1014,Closed,2026-10-10T01:51:00.000Z,Operations,15,9,completed
+REQ-1015,Request submitted,2026-10-08T05:12:00.000Z,IT,24,14.4,completed
+REQ-1015,Manager review,2026-10-08T19:01:00.000Z,IT,63,37.8,completed
+REQ-1015,Finance approval,2026-10-10T10:11:00.000Z,IT,46,27.6,completed
+REQ-1015,Fulfillment,2026-10-10T17:54:00.000Z,IT,217,151.9,completed
+REQ-1015,Closed,2026-10-10T19:39:00.000Z,IT,11,6.6,completed
+REQ-1016,Request submitted,2026-10-08T15:17:00.000Z,Procurement,22,13.2,completed
+REQ-1016,Manager review,2026-10-08T19:44:00.000Z,Procurement,57,34.2,completed
+REQ-1016,Finance approval,2026-10-09T04:18:00.000Z,Procurement,21,12.6,completed
+REQ-1016,Fulfillment,2026-10-09T08:07:00.000Z,Procurement,168,117.6,completed
+REQ-1016,Closed,2026-10-09T09:23:00.000Z,Procurement,15,9,completed
+REQ-1017,Request submitted,2026-10-08T19:40:00.000Z,Finance,43,25.8,completed
+REQ-1017,Manager review,2026-10-09T17:31:00.000Z,Finance,30,18,completed
+REQ-1017,Finance approval,2026-10-10T09:44:00.000Z,Finance,34,20.4,completed
+REQ-1017,Fulfillment,2026-10-10T15:32:00.000Z,Finance,118,82.6,completed
+REQ-1017,Closed,2026-10-10T16:44:00.000Z,Finance,7,4.2,completed
+REQ-1018,Request submitted,2026-10-08T22:31:00.000Z,Operations,18,10.8,completed
+REQ-1018,Manager review,2026-10-10T01:33:00.000Z,Operations,48,28.8,completed
+REQ-1018,Finance approval,2026-10-11T17:25:00.000Z,Operations,42,25.2,pending
+REQ-1019,Request submitted,2026-10-09T08:37:00.000Z,IT,26,15.6,completed
+REQ-1019,Manager review,2026-10-09T19:41:00.000Z,IT,45,27,completed
+REQ-1019,Finance approval,2026-10-10T00:41:00.000Z,IT,22,13.2,completed
+REQ-1019,Fulfillment,2026-10-10T10:30:00.000Z,IT,214,149.8,completed
+REQ-1019,Closed,2026-10-10T10:50:00.000Z,IT,13,7.8,completed
+REQ-1020,Request submitted,2026-10-09T10:33:00.000Z,Procurement,27,16.2,completed
+REQ-1020,Manager review,2026-10-09T20:55:00.000Z,Procurement,74,44.4,completed
+REQ-1020,Finance approval,2026-10-10T16:24:00.000Z,Procurement,50,30,completed
+REQ-1020,Fulfillment,2026-10-11T02:27:00.000Z,Procurement,225,157.5,completed
+REQ-1020,Closed,2026-10-11T03:41:00.000Z,Procurement,18,10.8,completed
+REQ-1021,Request submitted,2026-10-09T12:05:00.000Z,Finance,22,13.2,completed
+REQ-1021,Manager review,2026-10-10T10:04:00.000Z,Finance,74,44.4,completed
+REQ-1021,Finance approval,2026-10-11T08:47:00.000Z,Finance,53,31.8,completed
+REQ-1021,Fulfillment,2026-10-11T12:14:00.000Z,Finance,142,99.4,completed
+REQ-1021,Closed,2026-10-11T12:49:00.000Z,Finance,11,6.6,completed
+REQ-1022,Request submitted,2026-10-09T21:05:00.000Z,Operations,43,25.8,completed
+REQ-1022,Manager review,2026-10-10T06:11:00.000Z,Operations,43,25.8,completed
+REQ-1022,Finance approval,2026-10-11T07:16:00.000Z,Operations,23,13.8,pending
+REQ-1023,Request submitted,2026-10-09T22:39:00.000Z,IT,23,13.8,completed
+REQ-1023,Manager review,2026-10-10T23:04:00.000Z,IT,31,18.6,completed
+REQ-1023,Finance approval,2026-10-12T18:46:00.000Z,IT,39,23.4,completed
+REQ-1023,Fulfillment,2026-10-12T22:48:00.000Z,IT,106,74.2,completed
+REQ-1023,Closed,2026-10-12T23:36:00.000Z,IT,12,7.2,completed
+REQ-1024,Request submitted,2026-10-10T06:13:00.000Z,Procurement,37,22.2,completed
+REQ-1024,Manager review,2026-10-10T11:07:00.000Z,Procurement,36,21.6,completed
+REQ-1024,Finance approval,2026-10-11T17:43:00.000Z,Procurement,36,21.6,completed
+REQ-1024,Fulfillment,2026-10-11T21:01:00.000Z,Procurement,135,94.5,completed
+REQ-1024,Closed,2026-10-11T22:40:00.000Z,Procurement,14,8.4,completed
+REQ-1025,Request submitted,2026-10-10T13:34:00.000Z,Finance,39,23.4,completed
+REQ-1025,Manager review,2026-10-10T18:15:00.000Z,Finance,71,42.6,completed
+REQ-1025,Finance approval,2026-10-11T14:11:00.000Z,Finance,44,26.4,completed
+REQ-1025,Fulfillment,2026-10-11T21:05:00.000Z,Finance,131,91.7,completed
+REQ-1025,Closed,2026-10-11T21:57:00.000Z,Finance,12,7.2,completed
+REQ-1026,Request submitted,2026-10-10T12:34:00.000Z,Operations,26,15.6,completed
+REQ-1026,Manager review,2026-10-11T20:17:00.000Z,Operations,39,23.4,completed
+REQ-1026,Finance approval,2026-10-13T00:24:00.000Z,Operations,22,13.2,completed
+REQ-1026,Fulfillment,2026-10-13T04:03:00.000Z,Operations,120,84,completed
+REQ-1026,Closed,2026-10-13T06:07:00.000Z,Operations,10,6,completed
+REQ-1027,Request submitted,2026-10-10T13:45:00.000Z,IT,17,10.2,completed
+REQ-1027,Manager review,2026-10-11T11:09:00.000Z,IT,64,38.4,completed
+REQ-1027,Finance approval,2026-10-12T17:42:00.000Z,IT,21,12.6,completed
+REQ-1027,Fulfillment,2026-10-13T03:10:00.000Z,IT,178,124.6,completed
+REQ-1027,Closed,2026-10-13T03:31:00.000Z,IT,8,4.8,completed
+REQ-1028,Request submitted,2026-10-11T02:33:00.000Z,Procurement,17,10.2,completed
+REQ-1028,Manager review,2026-10-11T05:18:00.000Z,Procurement,63,37.8,completed
+REQ-1028,Finance approval,2026-10-11T11:30:00.000Z,Procurement,25,15,completed
+REQ-1028,Fulfillment,2026-10-11T16:41:00.000Z,Procurement,214,149.8,completed
+REQ-1028,Closed,2026-10-11T18:01:00.000Z,Procurement,7,4.2,completed
+REQ-1029,Request submitted,2026-10-11T01:55:00.000Z,Finance,28,16.8,completed
+REQ-1029,Manager review,2026-10-11T14:44:00.000Z,Finance,63,37.8,completed
+REQ-1029,Finance approval,2026-10-11T17:54:00.000Z,Finance,24,14.4,completed
+REQ-1029,Fulfillment,2026-10-11T22:16:00.000Z,Finance,141,98.7,completed
+REQ-1029,Closed,2026-10-11T23:20:00.000Z,Finance,7,4.2,completed
+REQ-1030,Request submitted,2026-10-11T08:59:00.000Z,Operations,33,19.8,completed
+REQ-1030,Manager review,2026-10-11T18:01:00.000Z,Operations,36,21.6,completed
+REQ-1030,Finance approval,2026-10-13T17:38:00.000Z,Operations,39,23.4,completed
+REQ-1030,Manager review,2026-10-14T01:56:00.000Z,Operations,25,15,completed
+REQ-1030,Finance approval,2026-10-14T18:51:00.000Z,Operations,30,18,completed
+REQ-1030,Fulfillment,2026-10-15T04:02:00.000Z,Operations,196,137.2,completed
+REQ-1030,Closed,2026-10-15T04:44:00.000Z,Operations,17,10.2,completed
+REQ-1031,Request submitted,2026-10-11T14:53:00.000Z,IT,16,9.6,completed
+REQ-1031,Manager review,2026-10-12T05:41:00.000Z,IT,57,34.2,completed
+REQ-1031,Finance approval,2026-10-12T13:13:00.000Z,IT,51,30.6,pending
+REQ-1032,Request submitted,2026-10-11T15:16:00.000Z,Procurement,21,12.6,completed
+REQ-1032,Manager review,2026-10-11T20:40:00.000Z,Procurement,69,41.4,completed
+REQ-1032,Finance approval,2026-10-12T15:27:00.000Z,Procurement,44,26.4,pending
+REQ-1033,Request submitted,2026-10-12T02:38:00.000Z,Finance,41,24.6,completed
+REQ-1033,Manager review,2026-10-12T08:22:00.000Z,Finance,32,19.2,completed
+REQ-1033,Finance approval,2026-10-13T12:30:00.000Z,Finance,23,13.8,completed
+REQ-1033,Fulfillment,2026-10-13T21:29:00.000Z,Finance,189,132.3,completed
+REQ-1033,Closed,2026-10-13T23:09:00.000Z,Finance,18,10.8,completed
+REQ-1034,Request submitted,2026-10-12T01:25:00.000Z,Operations,22,13.2,completed
+REQ-1034,Manager review,2026-10-12T18:05:00.000Z,Operations,36,21.6,completed
+REQ-1034,Finance approval,2026-10-13T00:03:00.000Z,Operations,47,28.2,completed
+REQ-1034,Fulfillment,2026-10-13T08:31:00.000Z,Operations,102,71.4,completed
+REQ-1034,Closed,2026-10-13T10:20:00.000Z,Operations,11,6.6,completed
+REQ-1035,Request submitted,2026-10-12T13:36:00.000Z,IT,40,24,completed
+REQ-1035,Manager review,2026-10-13T13:19:00.000Z,IT,30,18,completed
+REQ-1035,Finance approval,2026-10-14T05:11:00.000Z,IT,40,24,completed
+REQ-1035,Fulfillment,2026-10-14T13:29:00.000Z,IT,81,56.7,completed
+REQ-1035,Closed,2026-10-14T15:05:00.000Z,IT,16,9.6,completed
+REQ-1036,Request submitted,2026-10-12T17:24:00.000Z,Procurement,22,13.2,completed
+REQ-1036,Manager review,2026-10-13T07:58:00.000Z,Procurement,59,35.4,completed
+REQ-1036,Finance approval,2026-10-14T12:26:00.000Z,Procurement,33,19.8,completed
+REQ-1036,Fulfillment,2026-10-14T17:42:00.000Z,Procurement,123,86.1,completed
+REQ-1036,Closed,2026-10-14T18:06:00.000Z,Procurement,11,6.6,completed
+REQ-1037,Request submitted,2026-10-12T15:06:00.000Z,Finance,29,17.4,completed
+REQ-1037,Manager review,2026-10-12T22:08:00.000Z,Finance,58,34.8,completed
+REQ-1037,Finance approval,2026-10-13T14:28:00.000Z,Finance,51,30.6,completed
+REQ-1037,Fulfillment,2026-10-13T22:51:00.000Z,Finance,208,145.6,completed
+REQ-1037,Closed,2026-10-14T00:11:00.000Z,Finance,9,5.4,completed
+REQ-1038,Request submitted,2026-10-13T00:00:00.000Z,Operations,32,19.2,completed
+REQ-1038,Manager review,2026-10-14T01:39:00.000Z,Operations,32,19.2,completed
+REQ-1038,Finance approval,2026-10-15T11:34:00.000Z,Operations,45,27,completed
+REQ-1038,Fulfillment,2026-10-15T16:46:00.000Z,Operations,102,71.4,completed
+REQ-1038,Closed,2026-10-15T18:18:00.000Z,Operations,17,10.2,completed
+REQ-1039,Request submitted,2026-10-13T03:42:00.000Z,IT,31,18.6,completed
+REQ-1039,Manager review,2026-10-14T03:33:00.000Z,IT,57,34.2,completed
+REQ-1039,Finance approval,2026-10-14T09:06:00.000Z,IT,52,31.2,completed
+REQ-1039,Fulfillment,2026-10-14T15:57:00.000Z,IT,218,152.6,completed
+REQ-1039,Closed,2026-10-14T16:30:00.000Z,IT,18,10.8,completed
+REQ-1040,Request submitted,2026-10-13T06:30:00.000Z,Procurement,31,18.6,completed
+REQ-1040,Manager review,2026-10-13T12:18:00.000Z,Procurement,38,22.8,completed
+REQ-1040,Finance approval,2026-10-13T21:37:00.000Z,Procurement,29,17.4,completed
+REQ-1040,Fulfillment,2026-10-14T04:15:00.000Z,Procurement,121,84.7,completed
+REQ-1040,Closed,2026-10-14T05:06:00.000Z,Procurement,14,8.4,completed
+REQ-1041,Request submitted,2026-10-13T17:14:00.000Z,Finance,41,24.6,completed
+REQ-1041,Manager review,2026-10-14T10:50:00.000Z,Finance,67,40.2,completed
+REQ-1041,Finance approval,2026-10-14T16:07:00.000Z,Finance,50,30,completed
+REQ-1041,Fulfillment,2026-10-15T01:44:00.000Z,Finance,220,154,completed
+REQ-1041,Closed,2026-10-15T02:49:00.000Z,Finance,10,6,completed
+REQ-1042,Request submitted,2026-10-13T15:30:00.000Z,Operations,20,12,completed
+REQ-1042,Manager review,2026-10-14T02:00:00.000Z,Operations,70,42,completed
+REQ-1042,Finance approval,2026-10-15T08:53:00.000Z,Operations,35,21,completed
+REQ-1042,Fulfillment,2026-10-15T12:11:00.000Z,Operations,127,88.9,completed
+REQ-1042,Closed,2026-10-15T13:11:00.000Z,Operations,16,9.6,completed
+REQ-1043,Request submitted,2026-10-14T03:20:00.000Z,IT,22,13.2,completed
+REQ-1043,Manager review,2026-10-14T22:04:00.000Z,IT,62,37.2,completed
+REQ-1043,Finance approval,2026-10-15T06:58:00.000Z,IT,20,12,completed
+REQ-1043,Fulfillment,2026-10-15T14:16:00.000Z,IT,198,138.6,completed
+REQ-1043,Closed,2026-10-15T15:58:00.000Z,IT,13,7.8,completed
+REQ-1044,Request submitted,2026-10-14T04:47:00.000Z,Procurement,36,21.6,completed
+REQ-1044,Manager review,2026-10-14T08:43:00.000Z,Procurement,42,25.2,completed
+REQ-1044,Finance approval,2026-10-15T03:49:00.000Z,Procurement,26,15.6,completed
+REQ-1044,Fulfillment,2026-10-15T08:21:00.000Z,Procurement,186,130.2,completed
+REQ-1044,Closed,2026-10-15T09:45:00.000Z,Procurement,11,6.6,completed
+REQ-1045,Request submitted,2026-10-14T07:48:00.000Z,Finance,32,19.2,completed
+REQ-1045,Manager review,2026-10-15T05:24:00.000Z,Finance,58,34.8,completed
+REQ-1045,Finance approval,2026-10-15T16:50:00.000Z,Finance,32,19.2,completed
+REQ-1045,Fulfillment,2026-10-15T21:40:00.000Z,Finance,104,72.8,completed
+REQ-1045,Closed,2026-10-15T22:15:00.000Z,Finance,14,8.4,completed
+REQ-1046,Request submitted,2026-10-14T08:24:00.000Z,Operations,22,13.2,completed
+REQ-1046,Manager review,2026-10-15T11:48:00.000Z,Operations,51,30.6,completed
+REQ-1046,Finance approval,2026-10-17T13:48:00.000Z,Operations,45,27,completed
+REQ-1046,Fulfillment,2026-10-17T18:36:00.000Z,Operations,177,123.9,completed
+REQ-1046,Closed,2026-10-17T19:14:00.000Z,Operations,17,10.2,completed
+REQ-1047,Request submitted,2026-10-14T21:08:00.000Z,IT,38,22.8,completed
+REQ-1047,Manager review,2026-10-15T06:51:00.000Z,IT,69,41.4,completed
+REQ-1047,Finance approval,2026-10-16T17:27:00.000Z,IT,40,24,completed
+REQ-1047,Fulfillment,2026-10-17T01:57:00.000Z,IT,222,155.4,completed
+REQ-1047,Closed,2026-10-17T02:55:00.000Z,IT,14,8.4,completed
+REQ-1048,Request submitted,2026-10-15T01:18:00.000Z,Procurement,36,21.6,completed
+REQ-1048,Manager review,2026-10-15T21:08:00.000Z,Procurement,33,19.8,completed
+REQ-1048,Finance approval,2026-10-16T05:29:00.000Z,Procurement,20,12,completed
+REQ-1048,Fulfillment,2026-10-16T10:25:00.000Z,Procurement,93,65.1,completed
+REQ-1048,Closed,2026-10-16T11:22:00.000Z,Procurement,15,9,completed
+REQ-1049,Request submitted,2026-10-15T05:59:00.000Z,Finance,16,9.6,completed
+REQ-1049,Manager review,2026-10-15T16:12:00.000Z,Finance,45,27,completed
+REQ-1049,Finance approval,2026-10-16T05:47:00.000Z,Finance,28,16.8,completed
+REQ-1049,Fulfillment,2026-10-16T11:36:00.000Z,Finance,168,117.6,completed
+REQ-1049,Closed,2026-10-16T12:48:00.000Z,Finance,13,7.8,completed
+REQ-1050,Request submitted,2026-10-15T06:58:00.000Z,Operations,27,16.2,completed
+REQ-1050,Manager review,2026-10-15T11:59:00.000Z,Operations,49,29.4,completed
+REQ-1050,Finance approval,2026-10-16T11:16:00.000Z,Operations,27,16.2,completed
+REQ-1050,Manager review,2026-10-16T16:13:00.000Z,Operations,25,15,completed
+REQ-1050,Finance approval,2026-10-17T08:15:00.000Z,Operations,30,18,completed
+REQ-1050,Fulfillment,2026-10-17T13:46:00.000Z,Operations,217,151.9,completed
+REQ-1050,Closed,2026-10-17T15:08:00.000Z,Operations,9,5.4,completed
+REQ-1051,Request submitted,2026-10-15T11:36:00.000Z,IT,20,12,completed
+REQ-1051,Manager review,2026-10-16T03:07:00.000Z,IT,27,16.2,completed
+REQ-1051,Finance approval,2026-10-17T04:08:00.000Z,IT,47,28.2,completed
+REQ-1051,Fulfillment,2026-10-17T12:15:00.000Z,IT,95,66.5,completed
+REQ-1051,Closed,2026-10-17T13:03:00.000Z,IT,18,10.8,completed
+REQ-1052,Request submitted,2026-10-15T19:42:00.000Z,Procurement,35,21,completed
+REQ-1052,Manager review,2026-10-16T12:53:00.000Z,Procurement,49,29.4,completed
+REQ-1052,Finance approval,2026-10-16T21:48:00.000Z,Procurement,25,15,completed
+REQ-1052,Fulfillment,2026-10-17T06:37:00.000Z,Procurement,154,107.8,completed
+REQ-1052,Closed,2026-10-17T07:51:00.000Z,Procurement,17,10.2,completed
+REQ-1053,Request submitted,2026-10-15T21:46:00.000Z,Finance,24,14.4,completed
+REQ-1053,Manager review,2026-10-16T12:57:00.000Z,Finance,31,18.6,completed
+REQ-1053,Finance approval,2026-10-16T21:25:00.000Z,Finance,43,25.8,completed
+REQ-1053,Fulfillment,2026-10-17T04:05:00.000Z,Finance,161,112.7,completed
+REQ-1053,Closed,2026-10-17T04:31:00.000Z,Finance,12,7.2,completed
+REQ-1054,Request submitted,2026-10-16T08:14:00.000Z,Operations,28,16.8,completed
+REQ-1054,Manager review,2026-10-17T14:17:00.000Z,Operations,71,42.6,completed
+REQ-1054,Finance approval,2026-10-19T08:29:00.000Z,Operations,46,27.6,cancelled
+REQ-1055,Request submitted,2026-10-16T05:49:00.000Z,IT,16,9.6,completed
+REQ-1055,Manager review,2026-10-16T23:10:00.000Z,IT,74,44.4,completed
+REQ-1055,Finance approval,2026-10-17T19:10:00.000Z,IT,44,26.4,completed
+REQ-1055,Fulfillment,2026-10-18T01:36:00.000Z,IT,141,98.7,completed
+REQ-1055,Closed,2026-10-18T02:03:00.000Z,IT,13,7.8,completed
+REQ-1056,Request submitted,2026-10-16T10:08:00.000Z,Procurement,30,18,completed
+REQ-1056,Manager review,2026-10-17T02:36:00.000Z,Procurement,44,26.4,completed
+REQ-1056,Finance approval,2026-10-18T12:46:00.000Z,Procurement,35,21,completed
+REQ-1056,Fulfillment,2026-10-18T21:05:00.000Z,Procurement,172,120.4,completed
+REQ-1056,Closed,2026-10-18T21:39:00.000Z,Procurement,15,9,completed
+REQ-1057,Request submitted,2026-10-16T20:26:00.000Z,Finance,30,18,completed
+REQ-1057,Manager review,2026-10-17T00:57:00.000Z,Finance,55,33,completed
+REQ-1057,Finance approval,2026-10-18T02:37:00.000Z,Finance,26,15.6,completed
+REQ-1057,Fulfillment,2026-10-18T11:42:00.000Z,Finance,213,149.1,completed
+REQ-1057,Closed,2026-10-18T13:09:00.000Z,Finance,12,7.2,completed
+REQ-1058,Request submitted,2026-10-17T01:31:00.000Z,Operations,39,23.4,completed
+REQ-1058,Manager review,2026-10-17T11:04:00.000Z,Operations,34,20.4,completed
+REQ-1058,Finance approval,2026-10-19T06:09:00.000Z,Operations,24,14.4,cancelled
+REQ-1059,Request submitted,2026-10-17T07:21:00.000Z,IT,33,19.8,completed
+REQ-1059,Manager review,2026-10-17T22:21:00.000Z,IT,74,44.4,completed
+REQ-1059,Finance approval,2026-10-19T16:40:00.000Z,IT,31,18.6,completed
+REQ-1059,Fulfillment,2026-10-19T22:34:00.000Z,IT,168,117.6,completed
+REQ-1059,Closed,2026-10-19T23:32:00.000Z,IT,13,7.8,completed
+REQ-1060,Request submitted,2026-10-17T11:02:00.000Z,Procurement,36,21.6,completed
+REQ-1060,Manager review,2026-10-18T09:49:00.000Z,Procurement,73,43.8,completed
+REQ-1060,Finance approval,2026-10-18T17:45:00.000Z,Procurement,49,29.4,cancelled
+REQ-1061,Request submitted,2026-10-17T12:37:00.000Z,Finance,25,15,completed
+REQ-1061,Manager review,2026-10-17T20:54:00.000Z,Finance,51,30.6,completed
+REQ-1061,Finance approval,2026-10-18T00:59:00.000Z,Finance,40,24,completed
+REQ-1061,Fulfillment,2026-10-18T07:59:00.000Z,Finance,93,65.1,completed
+REQ-1061,Closed,2026-10-18T09:25:00.000Z,Finance,17,10.2,completed
+REQ-1062,Request submitted,2026-10-17T19:36:00.000Z,Operations,25,15,completed
+REQ-1062,Manager review,2026-10-18T15:08:00.000Z,Operations,53,31.8,completed
+REQ-1062,Finance approval,2026-10-19T22:53:00.000Z,Operations,24,14.4,completed
+REQ-1062,Fulfillment,2026-10-20T03:03:00.000Z,Operations,96,67.2,completed
+REQ-1062,Closed,2026-10-20T04:28:00.000Z,Operations,9,5.4,completed
+REQ-1063,Request submitted,2026-10-17T20:05:00.000Z,IT,36,21.6,completed
+REQ-1063,Manager review,2026-10-18T10:45:00.000Z,IT,58,34.8,completed
+REQ-1063,Finance approval,2026-10-19T13:03:00.000Z,IT,49,29.4,completed
+REQ-1063,Fulfillment,2026-10-19T19:59:00.000Z,IT,207,144.9,completed
+REQ-1063,Closed,2026-10-19T21:34:00.000Z,IT,12,7.2,completed
+REQ-1064,Request submitted,2026-10-18T01:26:00.000Z,Procurement,31,18.6,completed
+REQ-1064,Manager review,2026-10-18T20:25:00.000Z,Procurement,36,21.6,completed
+REQ-1064,Finance approval,2026-10-19T14:15:00.000Z,Procurement,27,16.2,completed
+REQ-1064,Fulfillment,2026-10-19T20:32:00.000Z,Procurement,121,84.7,completed
+REQ-1064,Closed,2026-10-19T21:05:00.000Z,Procurement,15,9,completed
+REQ-1065,Request submitted,2026-10-18T10:12:00.000Z,Finance,26,15.6,completed
+REQ-1065,Manager review,2026-10-18T21:42:00.000Z,Finance,30,18,completed
+REQ-1065,Finance approval,2026-10-20T02:53:00.000Z,Finance,34,20.4,completed
+REQ-1065,Manager review,2026-10-20T08:09:00.000Z,Finance,25,15,completed
+REQ-1065,Finance approval,2026-10-21T00:36:00.000Z,Finance,30,18,completed
+REQ-1065,Fulfillment,2026-10-21T07:29:00.000Z,Finance,190,133,completed
+REQ-1065,Closed,2026-10-21T08:44:00.000Z,Finance,12,7.2,completed
+REQ-1066,Request submitted,2026-10-18T18:05:00.000Z,Operations,40,24,completed
+REQ-1066,Manager review,2026-10-19T15:02:00.000Z,Operations,73,43.8,completed
+REQ-1066,Finance approval,2026-10-21T12:13:00.000Z,Operations,31,18.6,completed
+REQ-1066,Fulfillment,2026-10-21T18:17:00.000Z,Operations,201,140.7,completed
+REQ-1066,Closed,2026-10-21T19:51:00.000Z,Operations,16,9.6,completed
+REQ-1067,Request submitted,2026-10-18T20:46:00.000Z,IT,22,13.2,completed
+REQ-1067,Manager review,2026-10-19T02:16:00.000Z,IT,56,33.6,completed
+REQ-1067,Finance approval,2026-10-19T18:23:00.000Z,IT,23,13.8,pending
+REQ-1068,Request submitted,2026-10-18T18:35:00.000Z,Procurement,20,12,completed
+REQ-1068,Manager review,2026-10-19T14:20:00.000Z,Procurement,39,23.4,completed
+REQ-1068,Finance approval,2026-10-20T20:41:00.000Z,Procurement,43,25.8,completed
+REQ-1068,Fulfillment,2026-10-21T01:11:00.000Z,Procurement,140,98,completed
+REQ-1068,Closed,2026-10-21T02:34:00.000Z,Procurement,12,7.2,completed
+REQ-1069,Request submitted,2026-10-19T05:36:00.000Z,Finance,15,9,completed
+REQ-1069,Manager review,2026-10-20T04:19:00.000Z,Finance,65,39,completed
+REQ-1069,Finance approval,2026-10-20T19:31:00.000Z,Finance,45,27,completed
+REQ-1069,Fulfillment,2026-10-21T01:23:00.000Z,Finance,189,132.3,completed
+REQ-1069,Closed,2026-10-21T02:09:00.000Z,Finance,12,7.2,completed
+REQ-1070,Request submitted,2026-10-19T11:59:00.000Z,Operations,42,25.2,completed
+REQ-1070,Manager review,2026-10-20T15:40:00.000Z,Operations,42,25.2,completed
+REQ-1070,Finance approval,2026-10-22T09:02:00.000Z,Operations,24,14.4,completed
+REQ-1070,Fulfillment,2026-10-22T17:31:00.000Z,Operations,146,102.2,completed
+REQ-1070,Closed,2026-10-22T19:37:00.000Z,Operations,8,4.8,completed
+REQ-1071,Request submitted,2026-10-19T10:14:00.000Z,IT,25,15,completed
+REQ-1071,Manager review,2026-10-19T13:15:00.000Z,IT,66,39.6,completed
+REQ-1071,Finance approval,2026-10-19T18:09:00.000Z,IT,34,20.4,completed
+REQ-1071,Fulfillment,2026-10-19T21:43:00.000Z,IT,171,119.7,completed
+REQ-1071,Closed,2026-10-19T23:29:00.000Z,IT,17,10.2,completed
+REQ-1072,Request submitted,2026-10-19T21:58:00.000Z,Procurement,17,10.2,completed
+REQ-1072,Manager review,2026-10-20T06:31:00.000Z,Procurement,59,35.4,completed
+REQ-1072,Finance approval,2026-10-20T20:21:00.000Z,Procurement,53,31.8,completed
+REQ-1072,Fulfillment,2026-10-20T23:24:00.000Z,Procurement,132,92.4,completed
+REQ-1072,Closed,2026-10-21T00:44:00.000Z,Procurement,13,7.8,completed
+REQ-1073,Request submitted,2026-10-19T23:45:00.000Z,Finance,23,13.8,completed
+REQ-1073,Manager review,2026-10-20T04:34:00.000Z,Finance,72,43.2,completed
+REQ-1073,Finance approval,2026-10-20T17:43:00.000Z,Finance,24,14.4,completed
+REQ-1073,Manager review,2026-10-21T03:24:00.000Z,Finance,25,15,completed
+REQ-1073,Finance approval,2026-10-21T10:54:00.000Z,Finance,30,18,completed
+REQ-1073,Fulfillment,2026-10-21T19:23:00.000Z,Finance,203,142.1,completed
+REQ-1073,Closed,2026-10-21T20:25:00.000Z,Finance,18,10.8,completed
+REQ-1074,Request submitted,2026-10-20T03:51:00.000Z,Operations,41,24.6,completed
+REQ-1074,Manager review,2026-10-20T13:26:00.000Z,Operations,53,31.8,completed
+REQ-1074,Finance approval,2026-10-21T08:01:00.000Z,Operations,39,23.4,cancelled
+REQ-1075,Request submitted,2026-10-20T08:44:00.000Z,IT,17,10.2,completed
+REQ-1075,Manager review,2026-10-20T18:17:00.000Z,IT,49,29.4,completed
+REQ-1075,Finance approval,2026-10-21T21:02:00.000Z,IT,50,30,completed
+REQ-1075,Fulfillment,2026-10-22T01:45:00.000Z,IT,98,68.6,completed
+REQ-1075,Closed,2026-10-22T02:21:00.000Z,IT,8,4.8,completed
+REQ-1076,Request submitted,2026-10-20T13:20:00.000Z,Procurement,41,24.6,completed
+REQ-1076,Manager review,2026-10-21T04:25:00.000Z,Procurement,71,42.6,completed
+REQ-1076,Finance approval,2026-10-21T16:13:00.000Z,Procurement,38,22.8,completed
+REQ-1076,Fulfillment,2026-10-21T20:58:00.000Z,Procurement,203,142.1,completed
+REQ-1076,Closed,2026-10-21T22:01:00.000Z,Procurement,7,4.2,completed
+REQ-1077,Request submitted,2026-10-20T21:22:00.000Z,Finance,35,21,completed
+REQ-1077,Manager review,2026-10-21T10:39:00.000Z,Finance,29,17.4,completed
+REQ-1077,Finance approval,2026-10-22T08:55:00.000Z,Finance,39,23.4,completed
+REQ-1077,Fulfillment,2026-10-22T15:59:00.000Z,Finance,224,156.8,completed
+REQ-1077,Closed,2026-10-22T17:22:00.000Z,Finance,7,4.2,completed
+REQ-1078,Request submitted,2026-10-20T22:38:00.000Z,Operations,31,18.6,completed
+REQ-1078,Manager review,2026-10-21T12:59:00.000Z,Operations,55,33,completed
+REQ-1078,Finance approval,2026-10-22T10:45:00.000Z,Operations,47,28.2,completed
+REQ-1078,Fulfillment,2026-10-22T19:21:00.000Z,Operations,216,151.2,completed
+REQ-1078,Closed,2026-10-22T20:55:00.000Z,Operations,15,9,completed
+REQ-1079,Request submitted,2026-10-21T04:57:00.000Z,IT,23,13.8,completed
+REQ-1079,Manager review,2026-10-21T21:23:00.000Z,IT,45,27,completed
+REQ-1079,Finance approval,2026-10-23T06:07:00.000Z,IT,41,24.6,completed
+REQ-1079,Fulfillment,2026-10-23T14:01:00.000Z,IT,111,77.7,completed
+REQ-1079,Closed,2026-10-23T15:16:00.000Z,IT,9,5.4,completed
+REQ-1080,Request submitted,2026-10-21T11:21:00.000Z,Procurement,39,23.4,completed
+REQ-1080,Manager review,2026-10-21T18:30:00.000Z,Procurement,54,32.4,completed
+REQ-1080,Finance approval,2026-10-22T04:29:00.000Z,Procurement,40,24,completed
+REQ-1080,Fulfillment,2026-10-22T11:42:00.000Z,Procurement,135,94.5,completed
+REQ-1080,Closed,2026-10-22T13:07:00.000Z,Procurement,9,5.4,completed
+REQ-1081,Request submitted,2026-10-21T12:01:00.000Z,Finance,39,23.4,completed
+REQ-1081,Manager review,2026-10-21T22:30:00.000Z,Finance,53,31.8,completed
+REQ-1081,Finance approval,2026-10-22T07:13:00.000Z,Finance,48,28.8,completed
+REQ-1081,Fulfillment,2026-10-22T14:51:00.000Z,Finance,198,138.6,completed
+REQ-1081,Closed,2026-10-22T16:02:00.000Z,Finance,7,4.2,completed
+REQ-1082,Request submitted,2026-10-21T22:20:00.000Z,Operations,19,11.4,completed
+REQ-1082,Manager review,2026-10-23T01:47:00.000Z,Operations,35,21,completed
+REQ-1082,Finance approval,2026-10-24T16:32:00.000Z,Operations,26,15.6,completed
+REQ-1082,Fulfillment,2026-10-24T22:10:00.000Z,Operations,211,147.7,completed
+REQ-1082,Closed,2026-10-25T00:10:00.000Z,Operations,15,9,completed
+REQ-1083,Request submitted,2026-10-21T21:00:00.000Z,IT,40,24,completed
+REQ-1083,Manager review,2026-10-22T01:41:00.000Z,IT,32,19.2,completed
+REQ-1083,Finance approval,2026-10-22T19:53:00.000Z,IT,22,13.2,completed
+REQ-1083,Fulfillment,2026-10-22T23:06:00.000Z,IT,127,88.9,completed
+REQ-1083,Closed,2026-10-22T23:35:00.000Z,IT,14,8.4,completed
+REQ-1084,Request submitted,2026-10-22T01:56:00.000Z,Procurement,17,10.2,completed
+REQ-1084,Manager review,2026-10-22T19:00:00.000Z,Procurement,43,25.8,completed
+REQ-1084,Finance approval,2026-10-23T08:37:00.000Z,Procurement,25,15,completed
+REQ-1084,Fulfillment,2026-10-23T12:11:00.000Z,Procurement,150,105,completed
+REQ-1084,Closed,2026-10-23T13:39:00.000Z,Procurement,12,7.2,completed
+REQ-1085,Request submitted,2026-10-22T12:47:00.000Z,Finance,37,22.2,completed
+REQ-1085,Manager review,2026-10-22T20:53:00.000Z,Finance,63,37.8,completed
+REQ-1085,Finance approval,2026-10-23T07:18:00.000Z,Finance,28,16.8,pending
+REQ-1086,Request submitted,2026-10-22T18:10:00.000Z,Operations,22,13.2,completed
+REQ-1086,Manager review,2026-10-23T08:55:00.000Z,Operations,32,19.2,completed
+REQ-1086,Finance approval,2026-10-25T05:11:00.000Z,Operations,45,27,pending
+REQ-1087,Request submitted,2026-10-22T20:11:00.000Z,IT,43,25.8,completed
+REQ-1087,Manager review,2026-10-23T02:46:00.000Z,IT,67,40.2,completed
+REQ-1087,Finance approval,2026-10-24T05:55:00.000Z,IT,25,15,completed
+REQ-1087,Fulfillment,2026-10-24T12:13:00.000Z,IT,113,79.1,completed
+REQ-1087,Closed,2026-10-24T14:02:00.000Z,IT,14,8.4,completed
+REQ-1088,Request submitted,2026-10-22T19:39:00.000Z,Procurement,32,19.2,completed
+REQ-1088,Manager review,2026-10-23T01:12:00.000Z,Procurement,60,36,completed
+REQ-1088,Finance approval,2026-10-23T17:20:00.000Z,Procurement,25,15,pending
+REQ-1089,Request submitted,2026-10-22T23:33:00.000Z,Finance,29,17.4,completed
+REQ-1089,Manager review,2026-10-23T12:12:00.000Z,Finance,72,43.2,completed
+REQ-1089,Finance approval,2026-10-23T21:51:00.000Z,Finance,52,31.2,completed
+REQ-1089,Fulfillment,2026-10-24T04:09:00.000Z,Finance,141,98.7,completed
+REQ-1089,Closed,2026-10-24T05:34:00.000Z,Finance,11,6.6,completed
+REQ-1090,Request submitted,2026-10-23T11:20:00.000Z,Operations,24,14.4,completed
+REQ-1090,Manager review,2026-10-24T01:00:00.000Z,Operations,54,32.4,completed
+REQ-1090,Finance approval,2026-10-25T03:50:00.000Z,Operations,47,28.2,completed
+REQ-1090,Fulfillment,2026-10-25T11:49:00.000Z,Operations,220,154,completed
+REQ-1090,Closed,2026-10-25T12:16:00.000Z,Operations,16,9.6,completed
+REQ-1091,Request submitted,2026-10-23T11:07:00.000Z,IT,26,15.6,completed
+REQ-1091,Manager review,2026-10-24T02:03:00.000Z,IT,73,43.8,completed
+REQ-1091,Finance approval,2026-10-24T14:51:00.000Z,IT,31,18.6,completed
+REQ-1091,Fulfillment,2026-10-24T21:07:00.000Z,IT,182,127.4,completed
+REQ-1091,Closed,2026-10-24T22:35:00.000Z,IT,18,10.8,completed
+REQ-1092,Request submitted,2026-10-23T20:17:00.000Z,Procurement,33,19.8,completed
+REQ-1092,Manager review,2026-10-24T18:48:00.000Z,Procurement,31,18.6,completed
+REQ-1092,Finance approval,2026-10-25T18:00:00.000Z,Procurement,52,31.2,completed
+REQ-1092,Fulfillment,2026-10-25T22:53:00.000Z,Procurement,191,133.7,completed
+REQ-1092,Closed,2026-10-26T00:22:00.000Z,Procurement,16,9.6,completed
+REQ-1093,Request submitted,2026-10-24T03:14:00.000Z,Finance,23,13.8,completed
+REQ-1093,Manager review,2026-10-24T09:42:00.000Z,Finance,37,22.2,completed
+REQ-1093,Finance approval,2026-10-25T14:04:00.000Z,Finance,23,13.8,completed
+REQ-1093,Fulfillment,2026-10-25T22:30:00.000Z,Finance,167,116.9,completed
+REQ-1093,Closed,2026-10-25T23:30:00.000Z,Finance,13,7.8,completed
+REQ-1094,Request submitted,2026-10-24T08:14:00.000Z,Operations,32,19.2,completed
+REQ-1094,Manager review,2026-10-25T09:19:00.000Z,Operations,74,44.4,completed
+REQ-1094,Finance approval,2026-10-25T18:49:00.000Z,Operations,32,19.2,completed
+REQ-1094,Fulfillment,2026-10-25T23:57:00.000Z,Operations,209,146.3,completed
+REQ-1094,Closed,2026-10-26T01:12:00.000Z,Operations,18,10.8,completed
+REQ-1095,Request submitted,2026-10-24T06:22:00.000Z,IT,17,10.2,completed
+REQ-1095,Manager review,2026-10-25T01:53:00.000Z,IT,62,37.2,completed
+REQ-1095,Finance approval,2026-10-25T22:56:00.000Z,IT,33,19.8,completed
+REQ-1095,Fulfillment,2026-10-26T02:17:00.000Z,IT,84,58.8,completed
+REQ-1095,Closed,2026-10-26T04:07:00.000Z,IT,13,7.8,completed
+REQ-1096,Request submitted,2026-10-24T16:56:00.000Z,Procurement,25,15,completed
+REQ-1096,Manager review,2026-10-24T22:24:00.000Z,Procurement,56,33.6,completed
+REQ-1096,Finance approval,2026-10-25T21:05:00.000Z,Procurement,48,28.8,completed
+REQ-1096,Fulfillment,2026-10-26T03:53:00.000Z,Procurement,159,111.3,completed
+REQ-1096,Closed,2026-10-26T04:36:00.000Z,Procurement,7,4.2,completed
+REQ-1097,Request submitted,2026-10-24T22:45:00.000Z,Finance,17,10.2,completed
+REQ-1097,Manager review,2026-10-25T03:13:00.000Z,Finance,58,34.8,completed
+REQ-1097,Finance approval,2026-10-25T13:45:00.000Z,Finance,19,11.4,completed
+REQ-1097,Fulfillment,2026-10-25T22:25:00.000Z,Finance,209,146.3,completed
+REQ-1097,Closed,2026-10-25T23:46:00.000Z,Finance,15,9,completed
+REQ-1098,Request submitted,2026-10-25T00:06:00.000Z,Operations,39,23.4,completed
+REQ-1098,Manager review,2026-10-25T10:16:00.000Z,Operations,52,31.2,completed
+REQ-1098,Finance approval,2026-10-25T17:05:00.000Z,Operations,23,13.8,completed
+REQ-1098,Fulfillment,2026-10-26T01:38:00.000Z,Operations,103,72.1,completed
+REQ-1098,Closed,2026-10-26T02:54:00.000Z,Operations,11,6.6,completed
+REQ-1099,Request submitted,2026-10-25T03:18:00.000Z,IT,30,18,completed
+REQ-1099,Manager review,2026-10-25T14:20:00.000Z,IT,55,33,completed
+REQ-1099,Finance approval,2026-10-26T02:31:00.000Z,IT,26,15.6,completed
+REQ-1099,Fulfillment,2026-10-26T09:30:00.000Z,IT,149,104.3,completed
+REQ-1099,Closed,2026-10-26T09:54:00.000Z,IT,8,4.8,completed
+REQ-1100,Request submitted,2026-10-25T10:27:00.000Z,Procurement,17,10.2,completed
+REQ-1100,Manager review,2026-10-26T02:51:00.000Z,Procurement,39,23.4,completed
+REQ-1100,Finance approval,2026-10-26T12:53:00.000Z,Procurement,42,25.2,completed
+REQ-1100,Fulfillment,2026-10-26T20:03:00.000Z,Procurement,182,127.4,completed
+REQ-1100,Closed,2026-10-26T20:27:00.000Z,Procurement,9,5.4,completed
+REQ-1101,Request submitted,2026-10-25T17:16:00.000Z,Finance,37,22.2,completed
+REQ-1101,Manager review,2026-10-25T22:29:00.000Z,Finance,59,35.4,completed
+REQ-1101,Finance approval,2026-10-26T22:46:00.000Z,Finance,21,12.6,completed
+REQ-1101,Fulfillment,2026-10-27T04:05:00.000Z,Finance,199,139.3,completed
+REQ-1101,Closed,2026-10-27T05:18:00.000Z,Finance,18,10.8,completed
+REQ-1102,Request submitted,2026-10-25T16:09:00.000Z,Operations,17,10.2,completed
+REQ-1102,Manager review,2026-10-25T22:29:00.000Z,Operations,45,27,completed
+REQ-1102,Finance approval,2026-10-28T05:19:00.000Z,Operations,47,28.2,completed
+REQ-1102,Fulfillment,2026-10-28T15:20:00.000Z,Operations,103,72.1,completed
+REQ-1102,Closed,2026-10-28T16:11:00.000Z,Operations,14,8.4,completed
+REQ-1103,Request submitted,2026-10-26T03:42:00.000Z,IT,26,15.6,completed
+REQ-1103,Manager review,2026-10-26T17:17:00.000Z,IT,71,42.6,completed
+REQ-1103,Finance approval,2026-10-28T00:17:00.000Z,IT,41,24.6,cancelled
+REQ-1104,Request submitted,2026-10-26T04:40:00.000Z,Procurement,26,15.6,completed
+REQ-1104,Manager review,2026-10-26T17:11:00.000Z,Procurement,59,35.4,completed
+REQ-1104,Finance approval,2026-10-27T09:59:00.000Z,Procurement,43,25.8,completed
+REQ-1104,Fulfillment,2026-10-27T15:06:00.000Z,Procurement,171,119.7,completed
+REQ-1104,Closed,2026-10-27T16:06:00.000Z,Procurement,12,7.2,completed
+REQ-1105,Request submitted,2026-10-26T13:22:00.000Z,Finance,31,18.6,completed
+REQ-1105,Manager review,2026-10-27T07:28:00.000Z,Finance,52,31.2,completed
+REQ-1105,Finance approval,2026-10-27T23:43:00.000Z,Finance,24,14.4,completed
+REQ-1105,Manager review,2026-10-28T06:45:00.000Z,Finance,25,15,completed
+REQ-1105,Finance approval,2026-10-28T19:58:00.000Z,Finance,30,18,completed
+REQ-1105,Fulfillment,2026-10-29T05:49:00.000Z,Finance,222,155.4,completed
+REQ-1105,Closed,2026-10-29T06:13:00.000Z,Finance,7,4.2,completed
+REQ-1106,Request submitted,2026-10-26T10:49:00.000Z,Operations,19,11.4,completed
+REQ-1106,Manager review,2026-10-27T09:28:00.000Z,Operations,30,18,completed
+REQ-1106,Finance approval,2026-10-27T23:56:00.000Z,Operations,47,28.2,completed
+REQ-1106,Fulfillment,2026-10-28T04:53:00.000Z,Operations,101,70.7,completed
+REQ-1106,Closed,2026-10-28T06:09:00.000Z,Operations,19,11.4,completed
+REQ-1107,Request submitted,2026-10-26T16:47:00.000Z,IT,28,16.8,completed
+REQ-1107,Manager review,2026-10-27T08:22:00.000Z,IT,64,38.4,completed
+REQ-1107,Finance approval,2026-10-28T17:31:00.000Z,IT,47,28.2,completed
+REQ-1107,Fulfillment,2026-10-28T22:10:00.000Z,IT,201,140.7,completed
+REQ-1107,Closed,2026-10-28T22:37:00.000Z,IT,10,6,completed
+REQ-1108,Request submitted,2026-10-26T19:04:00.000Z,Procurement,43,25.8,completed
+REQ-1108,Manager review,2026-10-27T11:22:00.000Z,Procurement,59,35.4,completed
+REQ-1108,Finance approval,2026-10-28T15:58:00.000Z,Procurement,32,19.2,completed
+REQ-1108,Fulfillment,2026-10-28T20:51:00.000Z,Procurement,126,88.2,completed
+REQ-1108,Closed,2026-10-28T22:21:00.000Z,Procurement,17,10.2,completed
+REQ-1109,Request submitted,2026-10-27T04:14:00.000Z,Finance,37,22.2,completed
+REQ-1109,Manager review,2026-10-27T08:32:00.000Z,Finance,67,40.2,completed
+REQ-1109,Finance approval,2026-10-28T03:53:00.000Z,Finance,21,12.6,completed
+REQ-1109,Fulfillment,2026-10-28T12:37:00.000Z,Finance,174,121.8,completed
+REQ-1109,Closed,2026-10-28T13:35:00.000Z,Finance,9,5.4,completed
+REQ-1110,Request submitted,2026-10-27T05:56:00.000Z,Operations,19,11.4,completed
+REQ-1110,Manager review,2026-10-27T19:44:00.000Z,Operations,41,24.6,completed
+REQ-1110,Finance approval,2026-10-29T07:45:00.000Z,Operations,22,13.2,completed
+REQ-1110,Fulfillment,2026-10-29T17:34:00.000Z,Operations,219,153.3,completed
+REQ-1110,Closed,2026-10-29T18:29:00.000Z,Operations,15,9,completed
+REQ-1111,Request submitted,2026-10-27T09:05:00.000Z,IT,28,16.8,completed
+REQ-1111,Manager review,2026-10-27T14:42:00.000Z,IT,30,18,completed
+REQ-1111,Finance approval,2026-10-28T11:31:00.000Z,IT,49,29.4,pending
+REQ-1112,Request submitted,2026-10-27T20:28:00.000Z,Procurement,26,15.6,completed
+REQ-1112,Manager review,2026-10-28T13:08:00.000Z,Procurement,45,27,completed
+REQ-1112,Finance approval,2026-10-29T06:03:00.000Z,Procurement,52,31.2,completed
+REQ-1112,Fulfillment,2026-10-29T13:52:00.000Z,Procurement,93,65.1,completed
+REQ-1112,Closed,2026-10-29T14:38:00.000Z,Procurement,13,7.8,completed
+REQ-1113,Request submitted,2026-10-27T19:39:00.000Z,Finance,18,10.8,completed
+REQ-1113,Manager review,2026-10-28T17:56:00.000Z,Finance,59,35.4,completed
+REQ-1113,Finance approval,2026-10-30T00:51:00.000Z,Finance,51,30.6,completed
+REQ-1113,Fulfillment,2026-10-30T06:07:00.000Z,Finance,167,116.9,completed
+REQ-1113,Closed,2026-10-30T06:41:00.000Z,Finance,7,4.2,completed
+REQ-1114,Request submitted,2026-10-28T07:11:00.000Z,Operations,26,15.6,completed
+REQ-1114,Manager review,2026-10-28T17:28:00.000Z,Operations,73,43.8,completed
+REQ-1114,Finance approval,2026-10-30T09:28:00.000Z,Operations,35,21,completed
+REQ-1114,Manager review,2026-10-30T21:16:00.000Z,Operations,25,15,completed
+REQ-1114,Finance approval,2026-10-31T06:01:00.000Z,Operations,30,18,completed
+REQ-1114,Fulfillment,2026-10-31T15:08:00.000Z,Operations,112,78.4,completed
+REQ-1114,Closed,2026-10-31T16:02:00.000Z,Operations,16,9.6,completed
+REQ-1115,Request submitted,2026-10-28T08:30:00.000Z,IT,33,19.8,completed
+REQ-1115,Manager review,2026-10-28T20:33:00.000Z,IT,50,30,completed
+REQ-1115,Finance approval,2026-10-29T00:11:00.000Z,IT,25,15,completed
+REQ-1115,Fulfillment,2026-10-29T05:19:00.000Z,IT,188,131.6,completed
+REQ-1115,Closed,2026-10-29T05:53:00.000Z,IT,13,7.8,completed
+REQ-1116,Request submitted,2026-10-28T17:23:00.000Z,Procurement,26,15.6,completed
+REQ-1116,Manager review,2026-10-29T13:25:00.000Z,Procurement,69,41.4,completed
+REQ-1116,Finance approval,2026-10-30T20:45:00.000Z,Procurement,42,25.2,completed
+REQ-1116,Manager review,2026-10-31T02:35:00.000Z,Procurement,25,15,completed
+REQ-1116,Finance approval,2026-10-31T18:45:00.000Z,Procurement,30,18,completed
+REQ-1116,Fulfillment,2026-11-01T02:07:00.000Z,Procurement,153,107.1,completed
+REQ-1116,Closed,2026-11-01T02:41:00.000Z,Procurement,16,9.6,completed
+REQ-1117,Request submitted,2026-10-28T19:40:00.000Z,Finance,19,11.4,completed
+REQ-1117,Manager review,2026-10-29T04:39:00.000Z,Finance,60,36,completed
+REQ-1117,Finance approval,2026-10-29T09:07:00.000Z,Finance,31,18.6,completed
+REQ-1117,Fulfillment,2026-10-29T13:23:00.000Z,Finance,130,91,completed
+REQ-1117,Closed,2026-10-29T13:49:00.000Z,Finance,18,10.8,completed
+REQ-1118,Request submitted,2026-10-28T23:41:00.000Z,Operations,32,19.2,completed
+REQ-1118,Manager review,2026-10-29T21:49:00.000Z,Operations,36,21.6,completed
+REQ-1118,Finance approval,2026-10-31T15:54:00.000Z,Operations,31,18.6,completed
+REQ-1118,Fulfillment,2026-11-01T01:43:00.000Z,Operations,214,149.8,completed
+REQ-1118,Closed,2026-11-01T02:12:00.000Z,Operations,14,8.4,completed
+REQ-1119,Request submitted,2026-10-29T05:42:00.000Z,IT,17,10.2,completed
+REQ-1119,Manager review,2026-10-29T19:49:00.000Z,IT,52,31.2,completed
+REQ-1119,Finance approval,2026-10-29T23:34:00.000Z,IT,37,22.2,completed
+REQ-1119,Fulfillment,2026-10-30T06:22:00.000Z,IT,102,71.4,completed
+REQ-1119,Closed,2026-10-30T06:59:00.000Z,IT,16,9.6,completed
+REQ-1120,Request submitted,2026-10-29T09:26:00.000Z,Procurement,35,21,completed
+REQ-1120,Manager review,2026-10-30T04:27:00.000Z,Procurement,69,41.4,completed
+REQ-1120,Finance approval,2026-10-31T13:02:00.000Z,Procurement,35,21,completed
+REQ-1120,Fulfillment,2026-10-31T22:53:00.000Z,Procurement,210,147,completed
+REQ-1120,Closed,2026-11-01T00:06:00.000Z,Procurement,12,7.2,completed
+REQ-1121,Request submitted,2026-10-29T13:08:00.000Z,Finance,26,15.6,completed
+REQ-1121,Manager review,2026-10-29T17:37:00.000Z,Finance,51,30.6,completed
+REQ-1121,Finance approval,2026-10-30T02:32:00.000Z,Finance,43,25.8,completed
+REQ-1121,Fulfillment,2026-10-30T06:18:00.000Z,Finance,194,135.8,completed
+REQ-1121,Closed,2026-10-30T07:04:00.000Z,Finance,15,9,completed
+REQ-1122,Request submitted,2026-10-29T15:37:00.000Z,Operations,16,9.6,completed
+REQ-1122,Manager review,2026-10-30T01:10:00.000Z,Operations,40,24,completed
+REQ-1122,Finance approval,2026-10-30T23:56:00.000Z,Operations,34,20.4,completed
+REQ-1122,Fulfillment,2026-10-31T05:54:00.000Z,Operations,200,140,completed
+REQ-1122,Closed,2026-10-31T07:45:00.000Z,Operations,14,8.4,completed
+REQ-1123,Request submitted,2026-10-29T19:29:00.000Z,IT,40,24,completed
+REQ-1123,Manager review,2026-10-30T04:21:00.000Z,IT,31,18.6,completed
+REQ-1123,Finance approval,2026-10-30T22:34:00.000Z,IT,33,19.8,completed
+REQ-1123,Fulfillment,2026-10-31T02:08:00.000Z,IT,117,81.9,completed
+REQ-1123,Closed,2026-10-31T02:40:00.000Z,IT,11,6.6,completed
+REQ-1124,Request submitted,2026-10-30T04:21:00.000Z,Procurement,37,22.2,completed
+REQ-1124,Manager review,2026-10-30T15:49:00.000Z,Procurement,53,31.8,completed
+REQ-1124,Finance approval,2026-10-31T23:12:00.000Z,Procurement,38,22.8,completed
+REQ-1124,Fulfillment,2026-11-01T03:52:00.000Z,Procurement,123,86.1,completed
+REQ-1124,Closed,2026-11-01T05:06:00.000Z,Procurement,11,6.6,completed
+REQ-1125,Request submitted,2026-10-30T03:43:00.000Z,Finance,22,13.2,completed
+REQ-1125,Manager review,2026-10-30T22:26:00.000Z,Finance,56,33.6,completed
+REQ-1125,Finance approval,2026-11-01T12:13:00.000Z,Finance,24,14.4,completed
+REQ-1125,Fulfillment,2026-11-01T17:17:00.000Z,Finance,120,84,completed
+REQ-1125,Closed,2026-11-01T18:25:00.000Z,Finance,12,7.2,completed
+REQ-1126,Request submitted,2026-10-30T08:32:00.000Z,Operations,15,9,completed
+REQ-1126,Manager review,2026-10-31T11:08:00.000Z,Operations,47,28.2,completed
+REQ-1126,Finance approval,2026-10-31T23:57:00.000Z,Operations,48,28.8,pending
+REQ-1127,Request submitted,2026-10-30T15:30:00.000Z,IT,23,13.8,completed
+REQ-1127,Manager review,2026-10-31T03:10:00.000Z,IT,73,43.8,completed
+REQ-1127,Finance approval,2026-11-01T07:22:00.000Z,IT,43,25.8,completed
+REQ-1127,Fulfillment,2026-11-01T12:26:00.000Z,IT,101,70.7,completed
+REQ-1127,Closed,2026-11-01T14:00:00.000Z,IT,9,5.4,completed
+REQ-1128,Request submitted,2026-10-30T20:22:00.000Z,Procurement,18,10.8,completed
+REQ-1128,Manager review,2026-10-31T16:42:00.000Z,Procurement,48,28.8,completed
+REQ-1128,Finance approval,2026-11-02T01:51:00.000Z,Procurement,48,28.8,pending
+REQ-1129,Request submitted,2026-10-31T07:58:00.000Z,Finance,16,9.6,completed
+REQ-1129,Manager review,2026-10-31T11:53:00.000Z,Finance,38,22.8,completed
+REQ-1129,Finance approval,2026-10-31T19:30:00.000Z,Finance,51,30.6,completed
+REQ-1129,Fulfillment,2026-11-01T01:51:00.000Z,Finance,150,105,completed
+REQ-1129,Closed,2026-11-01T02:29:00.000Z,Finance,11,6.6,completed
+REQ-1130,Request submitted,2026-10-31T05:49:00.000Z,Operations,32,19.2,completed
+REQ-1130,Manager review,2026-10-31T09:02:00.000Z,Operations,35,21,completed
+REQ-1130,Finance approval,2026-11-02T01:29:00.000Z,Operations,53,31.8,completed
+REQ-1130,Fulfillment,2026-11-02T10:45:00.000Z,Operations,115,80.5,completed
+REQ-1130,Closed,2026-11-02T12:53:00.000Z,Operations,8,4.8,completed
+REQ-1131,Request submitted,2026-10-31T13:22:00.000Z,IT,16,9.6,completed
+REQ-1131,Manager review,2026-11-01T12:01:00.000Z,IT,38,22.8,completed
+REQ-1131,Finance approval,2026-11-01T20:19:00.000Z,IT,43,25.8,completed
+REQ-1131,Fulfillment,2026-11-02T06:46:00.000Z,IT,207,144.9,completed
+REQ-1131,Closed,2026-11-02T07:30:00.000Z,IT,18,10.8,completed
+REQ-1132,Request submitted,2026-10-31T17:55:00.000Z,Procurement,19,11.4,completed
+REQ-1132,Manager review,2026-11-01T13:32:00.000Z,Procurement,70,42,completed
+REQ-1132,Finance approval,2026-11-02T15:34:00.000Z,Procurement,41,24.6,completed
+REQ-1132,Fulfillment,2026-11-02T23:20:00.000Z,Procurement,122,85.4,completed
+REQ-1132,Closed,2026-11-02T23:53:00.000Z,Procurement,8,4.8,completed
+REQ-1133,Request submitted,2026-10-31T21:29:00.000Z,Finance,28,16.8,completed
+REQ-1133,Manager review,2026-11-01T01:16:00.000Z,Finance,32,19.2,completed
+REQ-1133,Finance approval,2026-11-02T03:50:00.000Z,Finance,26,15.6,completed
+REQ-1133,Fulfillment,2026-11-02T06:54:00.000Z,Finance,117,81.9,completed
+REQ-1133,Closed,2026-11-02T07:45:00.000Z,Finance,12,7.2,completed
+REQ-1134,Request submitted,2026-11-01T05:27:00.000Z,Operations,19,11.4,completed
+REQ-1134,Manager review,2026-11-01T11:14:00.000Z,Operations,70,42,completed
+REQ-1134,Finance approval,2026-11-02T14:47:00.000Z,Operations,34,20.4,completed
+REQ-1134,Fulfillment,2026-11-02T20:03:00.000Z,Operations,206,144.2,completed
+REQ-1134,Closed,2026-11-02T20:35:00.000Z,Operations,13,7.8,completed
+REQ-1135,Request submitted,2026-11-01T08:01:00.000Z,IT,35,21,completed
+REQ-1135,Manager review,2026-11-02T05:52:00.000Z,IT,62,37.2,completed
+REQ-1135,Finance approval,2026-11-03T13:58:00.000Z,IT,23,13.8,completed
+REQ-1135,Fulfillment,2026-11-03T21:32:00.000Z,IT,88,61.6,completed
+REQ-1135,Closed,2026-11-03T22:32:00.000Z,IT,8,4.8,completed
+REQ-1136,Request submitted,2026-11-01T18:26:00.000Z,Procurement,40,24,completed
+REQ-1136,Manager review,2026-11-02T09:43:00.000Z,Procurement,64,38.4,completed
+REQ-1136,Finance approval,2026-11-03T15:33:00.000Z,Procurement,33,19.8,completed
+REQ-1136,Manager review,2026-11-03T19:35:00.000Z,Procurement,25,15,completed
+REQ-1136,Finance approval,2026-11-04T02:54:00.000Z,Procurement,30,18,completed
+REQ-1136,Fulfillment,2026-11-04T07:46:00.000Z,Procurement,179,125.3,completed
+REQ-1136,Closed,2026-11-04T08:50:00.000Z,Procurement,9,5.4,completed
+REQ-1137,Request submitted,2026-11-01T19:32:00.000Z,Finance,35,21,completed
+REQ-1137,Manager review,2026-11-02T04:35:00.000Z,Finance,72,43.2,completed
+REQ-1137,Finance approval,2026-11-03T08:14:00.000Z,Finance,30,18,completed
+REQ-1137,Fulfillment,2026-11-03T16:59:00.000Z,Finance,196,137.2,completed
+REQ-1137,Closed,2026-11-03T18:36:00.000Z,Finance,13,7.8,completed
+REQ-1138,Request submitted,2026-11-01T22:37:00.000Z,Operations,22,13.2,completed
+REQ-1138,Manager review,2026-11-02T17:59:00.000Z,Operations,52,31.2,completed
+REQ-1138,Finance approval,2026-11-03T22:48:00.000Z,Operations,28,16.8,completed
+REQ-1138,Fulfillment,2026-11-04T09:22:00.000Z,Operations,223,156.1,completed
+REQ-1138,Closed,2026-11-04T10:03:00.000Z,Operations,10,6,completed
+REQ-1139,Request submitted,2026-11-02T01:38:00.000Z,IT,39,23.4,completed
+REQ-1139,Manager review,2026-11-02T09:35:00.000Z,IT,39,23.4,completed
+REQ-1139,Finance approval,2026-11-03T06:58:00.000Z,IT,46,27.6,completed
+REQ-1139,Fulfillment,2026-11-03T14:52:00.000Z,IT,114,79.8,completed
+REQ-1139,Closed,2026-11-03T16:36:00.000Z,IT,9,5.4,completed
+REQ-1140,Request submitted,2026-11-02T05:09:00.000Z,Procurement,29,17.4,completed
+REQ-1140,Manager review,2026-11-03T03:48:00.000Z,Procurement,44,26.4,completed
+REQ-1140,Finance approval,2026-11-03T08:43:00.000Z,Procurement,23,13.8,completed
+REQ-1140,Fulfillment,2026-11-03T15:30:00.000Z,Procurement,191,133.7,completed
+REQ-1140,Closed,2026-11-03T15:50:00.000Z,Procurement,7,4.2,completed
+REQ-1141,Request submitted,2026-11-02T09:48:00.000Z,Finance,27,16.2,completed
+REQ-1141,Manager review,2026-11-02T17:19:00.000Z,Finance,49,29.4,completed
+REQ-1141,Finance approval,2026-11-03T20:09:00.000Z,Finance,46,27.6,completed
+REQ-1141,Fulfillment,2026-11-04T03:28:00.000Z,Finance,156,109.2,completed
+REQ-1141,Closed,2026-11-04T04:56:00.000Z,Finance,17,10.2,completed
+REQ-1142,Request submitted,2026-11-02T16:37:00.000Z,Operations,42,25.2,completed
+REQ-1142,Manager review,2026-11-03T13:31:00.000Z,Operations,59,35.4,completed
+REQ-1142,Finance approval,2026-11-03T18:36:00.000Z,Operations,48,28.8,completed
+REQ-1142,Fulfillment,2026-11-04T05:58:00.000Z,Operations,162,113.4,completed
+REQ-1142,Closed,2026-11-04T07:53:00.000Z,Operations,10,6,completed
+REQ-1143,Request submitted,2026-11-02T20:15:00.000Z,IT,38,22.8,completed
+REQ-1143,Manager review,2026-11-03T21:42:00.000Z,IT,74,44.4,completed
+REQ-1143,Finance approval,2026-11-04T09:34:00.000Z,IT,32,19.2,completed
+REQ-1143,Fulfillment,2026-11-04T14:43:00.000Z,IT,123,86.1,completed
+REQ-1143,Closed,2026-11-04T15:43:00.000Z,IT,9,5.4,completed
+REQ-1144,Request submitted,2026-11-03T07:51:00.000Z,Procurement,40,24,completed
+REQ-1144,Manager review,2026-11-04T02:55:00.000Z,Procurement,69,41.4,completed
+REQ-1144,Finance approval,2026-11-04T13:32:00.000Z,Procurement,40,24,completed
+REQ-1144,Fulfillment,2026-11-04T17:09:00.000Z,Procurement,170,119,completed
+REQ-1144,Closed,2026-11-04T18:18:00.000Z,Procurement,10,6,completed
+REQ-1145,Request submitted,2026-11-03T04:37:00.000Z,Finance,25,15,completed
+REQ-1145,Manager review,2026-11-03T14:53:00.000Z,Finance,60,36,completed
+REQ-1145,Finance approval,2026-11-04T08:45:00.000Z,Finance,27,16.2,completed
+REQ-1145,Fulfillment,2026-11-04T16:33:00.000Z,Finance,155,108.5,completed
+REQ-1145,Closed,2026-11-04T17:49:00.000Z,Finance,11,6.6,completed
+REQ-1146,Request submitted,2026-11-03T10:55:00.000Z,Operations,23,13.8,completed
+REQ-1146,Manager review,2026-11-04T12:29:00.000Z,Operations,33,19.8,completed
+REQ-1146,Finance approval,2026-11-05T03:57:00.000Z,Operations,32,19.2,completed
+REQ-1146,Fulfillment,2026-11-05T12:00:00.000Z,Operations,196,137.2,completed
+REQ-1146,Closed,2026-11-05T13:12:00.000Z,Operations,16,9.6,completed
+REQ-1147,Request submitted,2026-11-03T22:55:00.000Z,IT,21,12.6,completed
+REQ-1147,Manager review,2026-11-05T00:27:00.000Z,IT,41,24.6,completed
+REQ-1147,Finance approval,2026-11-05T13:08:00.000Z,IT,53,31.8,completed
+REQ-1147,Fulfillment,2026-11-05T21:32:00.000Z,IT,119,83.3,completed
+REQ-1147,Closed,2026-11-05T22:21:00.000Z,IT,11,6.6,completed
+REQ-1148,Request submitted,2026-11-04T02:34:00.000Z,Procurement,21,12.6,completed
+REQ-1148,Manager review,2026-11-04T16:10:00.000Z,Procurement,41,24.6,completed
+REQ-1148,Finance approval,2026-11-05T23:39:00.000Z,Procurement,43,25.8,completed
+REQ-1148,Fulfillment,2026-11-06T05:27:00.000Z,Procurement,131,91.7,completed
+REQ-1148,Closed,2026-11-06T06:49:00.000Z,Procurement,17,10.2,completed
+REQ-1149,Request submitted,2026-11-04T01:38:00.000Z,Finance,24,14.4,completed
+REQ-1149,Manager review,2026-11-05T00:44:00.000Z,Finance,54,32.4,completed
+REQ-1149,Finance approval,2026-11-05T14:28:00.000Z,Finance,39,23.4,completed
+REQ-1149,Fulfillment,2026-11-05T21:39:00.000Z,Finance,221,154.7,completed
+REQ-1149,Closed,2026-11-05T22:46:00.000Z,Finance,10,6,completed
+REQ-1150,Request submitted,2026-11-04T04:44:00.000Z,Operations,41,24.6,completed
+REQ-1150,Manager review,2026-11-05T12:25:00.000Z,Operations,70,42,completed
+REQ-1150,Finance approval,2026-11-07T00:34:00.000Z,Operations,39,23.4,completed
+REQ-1150,Fulfillment,2026-11-07T04:44:00.000Z,Operations,210,147,completed
+REQ-1150,Closed,2026-11-07T06:07:00.000Z,Operations,11,6.6,completed
+REQ-1151,Request submitted,2026-11-04T15:12:00.000Z,IT,40,24,completed
+REQ-1151,Manager review,2026-11-05T02:06:00.000Z,IT,39,23.4,completed
+REQ-1151,Finance approval,2026-11-05T21:56:00.000Z,IT,31,18.6,completed
+REQ-1151,Fulfillment,2026-11-06T02:16:00.000Z,IT,117,81.9,completed
+REQ-1151,Closed,2026-11-06T03:27:00.000Z,IT,12,7.2,completed
+REQ-1152,Request submitted,2026-11-04T17:20:00.000Z,Procurement,18,10.8,completed
+REQ-1152,Manager review,2026-11-05T16:03:00.000Z,Procurement,69,41.4,completed
+REQ-1152,Finance approval,2026-11-06T14:47:00.000Z,Procurement,41,24.6,completed
+REQ-1152,Manager review,2026-11-07T02:29:00.000Z,Procurement,25,15,completed
+REQ-1152,Finance approval,2026-11-07T20:17:00.000Z,Procurement,30,18,completed
+REQ-1152,Fulfillment,2026-11-08T03:18:00.000Z,Procurement,217,151.9,completed
+REQ-1152,Closed,2026-11-08T03:35:00.000Z,Procurement,8,4.8,completed
+REQ-1153,Request submitted,2026-11-04T23:48:00.000Z,Finance,19,11.4,completed
+REQ-1153,Manager review,2026-11-05T11:45:00.000Z,Finance,67,40.2,completed
+REQ-1153,Finance approval,2026-11-05T22:14:00.000Z,Finance,35,21,completed
+REQ-1153,Fulfillment,2026-11-06T02:32:00.000Z,Finance,220,154,completed
+REQ-1153,Closed,2026-11-06T03:18:00.000Z,Finance,9,5.4,completed
+REQ-1154,Request submitted,2026-11-05T08:39:00.000Z,Operations,23,13.8,completed
+REQ-1154,Manager review,2026-11-05T22:37:00.000Z,Operations,48,28.8,completed
+REQ-1154,Finance approval,2026-11-07T00:06:00.000Z,Operations,31,18.6,completed
+REQ-1154,Fulfillment,2026-11-07T06:20:00.000Z,Operations,126,88.2,completed
+REQ-1154,Closed,2026-11-07T07:39:00.000Z,Operations,13,7.8,completed
+REQ-1155,Request submitted,2026-11-05T12:38:00.000Z,IT,36,21.6,completed
+REQ-1155,Manager review,2026-11-05T22:19:00.000Z,IT,33,19.8,completed
+REQ-1155,Finance approval,2026-11-07T12:11:00.000Z,IT,27,16.2,completed
+REQ-1155,Fulfillment,2026-11-07T21:44:00.000Z,IT,153,107.1,completed
+REQ-1155,Closed,2026-11-07T23:24:00.000Z,IT,7,4.2,completed
+REQ-1156,Request submitted,2026-11-05T15:14:00.000Z,Procurement,33,19.8,completed
+REQ-1156,Manager review,2026-11-05T23:48:00.000Z,Procurement,33,19.8,completed
+REQ-1156,Finance approval,2026-11-06T20:26:00.000Z,Procurement,47,28.2,completed
+REQ-1156,Fulfillment,2026-11-07T02:24:00.000Z,Procurement,217,151.9,completed
+REQ-1156,Closed,2026-11-07T03:35:00.000Z,Procurement,11,6.6,completed
+REQ-1157,Request submitted,2026-11-05T15:06:00.000Z,Finance,24,14.4,completed
+REQ-1157,Manager review,2026-11-05T21:44:00.000Z,Finance,68,40.8,completed
+REQ-1157,Finance approval,2026-11-06T14:33:00.000Z,Finance,30,18,completed
+REQ-1157,Fulfillment,2026-11-07T00:10:00.000Z,Finance,200,140,completed
+REQ-1157,Closed,2026-11-07T00:43:00.000Z,Finance,14,8.4,completed
+REQ-1158,Request submitted,2026-11-06T01:10:00.000Z,Operations,33,19.8,completed
+REQ-1158,Manager review,2026-11-06T18:03:00.000Z,Operations,44,26.4,completed
+REQ-1158,Finance approval,2026-11-08T03:12:00.000Z,Operations,44,26.4,completed
+REQ-1158,Manager review,2026-11-08T11:33:00.000Z,Operations,25,15,completed
+REQ-1158,Finance approval,2026-11-09T06:20:00.000Z,Operations,30,18,completed
+REQ-1158,Fulfillment,2026-11-09T13:06:00.000Z,Operations,208,145.6,completed
+REQ-1158,Closed,2026-11-09T13:28:00.000Z,Operations,8,4.8,completed
+REQ-1159,Request submitted,2026-11-06T06:20:00.000Z,IT,33,19.8,completed
+REQ-1159,Manager review,2026-11-06T21:56:00.000Z,IT,42,25.2,completed
+REQ-1159,Finance approval,2026-11-08T14:34:00.000Z,IT,35,21,completed
+REQ-1159,Fulfillment,2026-11-08T17:08:00.000Z,IT,99,69.3,completed
+REQ-1159,Closed,2026-11-08T18:31:00.000Z,IT,12,7.2,completed
+REQ-1160,Request submitted,2026-11-06T05:13:00.000Z,Procurement,22,13.2,completed
+REQ-1160,Manager review,2026-11-07T04:00:00.000Z,Procurement,58,34.8,completed
+REQ-1160,Finance approval,2026-11-08T13:40:00.000Z,Procurement,21,12.6,completed
+REQ-1160,Manager review,2026-11-08T22:33:00.000Z,Procurement,25,15,completed
+REQ-1160,Finance approval,2026-11-09T10:31:00.000Z,Procurement,30,18,completed
+REQ-1160,Fulfillment,2026-11-09T16:06:00.000Z,Procurement,127,88.9,completed
+REQ-1160,Closed,2026-11-09T17:37:00.000Z,Procurement,8,4.8,completed
+REQ-1161,Request submitted,2026-11-06T12:31:00.000Z,Finance,21,12.6,completed
+REQ-1161,Manager review,2026-11-06T19:17:00.000Z,Finance,72,43.2,completed
+REQ-1161,Finance approval,2026-11-07T19:58:00.000Z,Finance,21,12.6,completed
+REQ-1161,Fulfillment,2026-11-08T00:56:00.000Z,Finance,133,93.1,completed
+REQ-1161,Closed,2026-11-08T02:05:00.000Z,Finance,7,4.2,completed
+REQ-1162,Request submitted,2026-11-06T19:47:00.000Z,Operations,33,19.8,completed
+REQ-1162,Manager review,2026-11-07T09:39:00.000Z,Operations,57,34.2,completed
+REQ-1162,Finance approval,2026-11-08T21:30:00.000Z,Operations,51,30.6,completed
+REQ-1162,Fulfillment,2026-11-09T03:56:00.000Z,Operations,122,85.4,completed
+REQ-1162,Closed,2026-11-09T05:36:00.000Z,Operations,11,6.6,completed
+REQ-1163,Request submitted,2026-11-07T03:59:00.000Z,IT,30,18,completed
+REQ-1163,Manager review,2026-11-07T20:22:00.000Z,IT,68,40.8,completed
+REQ-1163,Finance approval,2026-11-09T06:09:00.000Z,IT,29,17.4,completed
+REQ-1163,Fulfillment,2026-11-09T10:38:00.000Z,IT,161,112.7,completed
+REQ-1163,Closed,2026-11-09T11:16:00.000Z,IT,18,10.8,completed
+REQ-1164,Request submitted,2026-11-07T03:29:00.000Z,Procurement,32,19.2,completed
+REQ-1164,Manager review,2026-11-07T22:21:00.000Z,Procurement,73,43.8,completed
+REQ-1164,Finance approval,2026-11-08T14:49:00.000Z,Procurement,26,15.6,completed
+REQ-1164,Fulfillment,2026-11-08T19:17:00.000Z,Procurement,151,105.7,completed
+REQ-1164,Closed,2026-11-08T20:41:00.000Z,Procurement,7,4.2,completed
+REQ-1165,Request submitted,2026-11-07T10:22:00.000Z,Finance,23,13.8,completed
+REQ-1165,Manager review,2026-11-08T07:43:00.000Z,Finance,49,29.4,completed
+REQ-1165,Finance approval,2026-11-09T04:09:00.000Z,Finance,46,27.6,completed
+REQ-1165,Fulfillment,2026-11-09T12:13:00.000Z,Finance,218,152.6,completed
+REQ-1165,Closed,2026-11-09T13:24:00.000Z,Finance,18,10.8,completed
+REQ-1166,Request submitted,2026-11-07T13:48:00.000Z,Operations,23,13.8,completed
+REQ-1166,Manager review,2026-11-08T16:03:00.000Z,Operations,57,34.2,completed
+REQ-1166,Finance approval,2026-11-10T13:40:00.000Z,Operations,24,14.4,completed
+REQ-1166,Fulfillment,2026-11-10T21:10:00.000Z,Operations,172,120.4,completed
+REQ-1166,Closed,2026-11-10T21:48:00.000Z,Operations,17,10.2,completed
+REQ-1167,Request submitted,2026-11-07T16:12:00.000Z,IT,17,10.2,completed
+REQ-1167,Manager review,2026-11-08T07:01:00.000Z,IT,55,33,completed
+REQ-1167,Finance approval,2026-11-08T11:50:00.000Z,IT,44,26.4,completed
+REQ-1167,Fulfillment,2026-11-08T19:40:00.000Z,IT,83,58.1,completed
+REQ-1167,Closed,2026-11-08T20:29:00.000Z,IT,12,7.2,completed
+REQ-1168,Request submitted,2026-11-08T00:49:00.000Z,Procurement,25,15,completed
+REQ-1168,Manager review,2026-11-08T07:12:00.000Z,Procurement,38,22.8,completed
+REQ-1168,Finance approval,2026-11-08T21:16:00.000Z,Procurement,45,27,completed
+REQ-1168,Fulfillment,2026-11-09T01:46:00.000Z,Procurement,107,74.9,completed
+REQ-1168,Closed,2026-11-09T02:30:00.000Z,Procurement,7,4.2,completed
+REQ-1169,Request submitted,2026-11-08T03:48:00.000Z,Finance,37,22.2,completed
+REQ-1169,Manager review,2026-11-09T02:04:00.000Z,Finance,58,34.8,completed
+REQ-1169,Finance approval,2026-11-10T07:36:00.000Z,Finance,33,19.8,completed
+REQ-1169,Fulfillment,2026-11-10T15:22:00.000Z,Finance,135,94.5,completed
+REQ-1169,Closed,2026-11-10T15:53:00.000Z,Finance,16,9.6,completed
+REQ-1170,Request submitted,2026-11-08T09:49:00.000Z,Operations,30,18,completed
+REQ-1170,Manager review,2026-11-08T18:30:00.000Z,Operations,68,40.8,completed
+REQ-1170,Finance approval,2026-11-09T10:20:00.000Z,Operations,31,18.6,completed
+REQ-1170,Fulfillment,2026-11-09T20:50:00.000Z,Operations,132,92.4,completed
+REQ-1170,Closed,2026-11-09T21:57:00.000Z,Operations,12,7.2,completed
+REQ-1171,Request submitted,2026-11-08T14:41:00.000Z,IT,16,9.6,completed
+REQ-1171,Manager review,2026-11-08T20:08:00.000Z,IT,37,22.2,completed
+REQ-1171,Finance approval,2026-11-09T18:36:00.000Z,IT,26,15.6,completed
+REQ-1171,Fulfillment,2026-11-10T02:33:00.000Z,IT,111,77.7,completed
+REQ-1171,Closed,2026-11-10T04:12:00.000Z,IT,15,9,completed
+REQ-1172,Request submitted,2026-11-08T18:06:00.000Z,Procurement,28,16.8,completed
+REQ-1172,Manager review,2026-11-09T11:59:00.000Z,Procurement,38,22.8,completed
+REQ-1172,Finance approval,2026-11-10T00:03:00.000Z,Procurement,31,18.6,completed
+REQ-1172,Fulfillment,2026-11-10T08:05:00.000Z,Procurement,102,71.4,completed
+REQ-1172,Closed,2026-11-10T08:33:00.000Z,Procurement,11,6.6,completed
+REQ-1173,Request submitted,2026-11-09T00:06:00.000Z,Finance,22,13.2,completed
+REQ-1173,Manager review,2026-11-09T07:20:00.000Z,Finance,65,39,completed
+REQ-1173,Finance approval,2026-11-10T05:22:00.000Z,Finance,47,28.2,completed
+REQ-1173,Fulfillment,2026-11-10T09:29:00.000Z,Finance,141,98.7,completed
+REQ-1173,Closed,2026-11-10T09:55:00.000Z,Finance,11,6.6,completed
+REQ-1174,Request submitted,2026-11-08T23:31:00.000Z,Operations,35,21,completed
+REQ-1174,Manager review,2026-11-09T15:20:00.000Z,Operations,57,34.2,completed
+REQ-1174,Finance approval,2026-11-10T13:50:00.000Z,Operations,28,16.8,completed
+REQ-1174,Fulfillment,2026-11-10T17:37:00.000Z,Operations,164,114.8,completed
+REQ-1174,Closed,2026-11-10T19:12:00.000Z,Operations,7,4.2,completed
+REQ-1175,Request submitted,2026-11-09T07:48:00.000Z,IT,20,12,completed
+REQ-1175,Manager review,2026-11-09T13:28:00.000Z,IT,62,37.2,completed
+REQ-1175,Finance approval,2026-11-10T01:29:00.000Z,IT,51,30.6,completed
+REQ-1175,Manager review,2026-11-10T13:24:00.000Z,IT,25,15,completed
+REQ-1175,Finance approval,2026-11-10T20:48:00.000Z,IT,30,18,completed
+REQ-1175,Fulfillment,2026-11-11T01:28:00.000Z,IT,96,67.2,completed
+REQ-1175,Closed,2026-11-11T03:15:00.000Z,IT,12,7.2,completed
+REQ-1176,Request submitted,2026-11-09T18:28:00.000Z,Procurement,40,24,completed
+REQ-1176,Manager review,2026-11-10T04:02:00.000Z,Procurement,32,19.2,completed
+REQ-1176,Finance approval,2026-11-11T05:57:00.000Z,Procurement,47,28.2,completed
+REQ-1176,Fulfillment,2026-11-11T13:09:00.000Z,Procurement,142,99.4,completed
+REQ-1176,Closed,2026-11-11T13:41:00.000Z,Procurement,14,8.4,completed
+REQ-1177,Request submitted,2026-11-09T20:18:00.000Z,Finance,39,23.4,completed
+REQ-1177,Manager review,2026-11-10T00:15:00.000Z,Finance,45,27,completed
+REQ-1177,Finance approval,2026-11-11T10:00:00.000Z,Finance,38,22.8,completed
+REQ-1177,Fulfillment,2026-11-11T18:18:00.000Z,Finance,143,100.1,completed
+REQ-1177,Closed,2026-11-11T19:20:00.000Z,Finance,8,4.8,completed
+REQ-1178,Request submitted,2026-11-10T04:06:00.000Z,Operations,35,21,completed
+REQ-1178,Manager review,2026-11-11T00:55:00.000Z,Operations,30,18,completed
+REQ-1178,Finance approval,2026-11-13T06:21:00.000Z,Operations,37,22.2,completed
+REQ-1178,Fulfillment,2026-11-13T18:15:00.000Z,Operations,220,154,completed
+REQ-1178,Closed,2026-11-13T18:42:00.000Z,Operations,9,5.4,completed
+REQ-1179,Request submitted,2026-11-10T06:41:00.000Z,IT,42,25.2,completed
+REQ-1179,Manager review,2026-11-10T11:13:00.000Z,IT,61,36.6,completed
+REQ-1179,Finance approval,2026-11-11T08:06:00.000Z,IT,22,13.2,completed
+REQ-1179,Fulfillment,2026-11-11T12:18:00.000Z,IT,96,67.2,completed
+REQ-1179,Closed,2026-11-11T12:33:00.000Z,IT,7,4.2,completed
+REQ-1180,Request submitted,2026-11-10T11:31:00.000Z,Procurement,41,24.6,completed
+REQ-1180,Manager review,2026-11-11T06:50:00.000Z,Procurement,29,17.4,completed
+REQ-1180,Finance approval,2026-11-11T14:20:00.000Z,Procurement,54,32.4,completed
+REQ-1180,Fulfillment,2026-11-11T21:09:00.000Z,Procurement,220,154,completed
+REQ-1180,Closed,2026-11-11T22:37:00.000Z,Procurement,18,10.8,completed
+REQ-1181,Request submitted,2026-11-10T15:58:00.000Z,Finance,39,23.4,completed
+REQ-1181,Manager review,2026-11-11T02:03:00.000Z,Finance,28,16.8,completed
+REQ-1181,Finance approval,2026-11-12T03:00:00.000Z,Finance,36,21.6,pending
+REQ-1182,Request submitted,2026-11-10T20:32:00.000Z,Operations,28,16.8,completed
+REQ-1182,Manager review,2026-11-11T00:41:00.000Z,Operations,60,36,completed
+REQ-1182,Finance approval,2026-11-11T09:24:00.000Z,Operations,38,22.8,completed
+REQ-1182,Fulfillment,2026-11-11T19:27:00.000Z,Operations,115,80.5,completed
+REQ-1182,Closed,2026-11-11T21:27:00.000Z,Operations,11,6.6,completed
+REQ-1183,Request submitted,2026-11-10T18:48:00.000Z,IT,42,25.2,completed
+REQ-1183,Manager review,2026-11-11T20:33:00.000Z,IT,27,16.2,completed
+REQ-1183,Finance approval,2026-11-13T14:51:00.000Z,IT,33,19.8,completed
+REQ-1183,Fulfillment,2026-11-13T22:50:00.000Z,IT,161,112.7,completed
+REQ-1183,Closed,2026-11-14T00:27:00.000Z,IT,12,7.2,completed
+REQ-1184,Request submitted,2026-11-11T05:03:00.000Z,Procurement,40,24,completed
+REQ-1184,Manager review,2026-11-11T07:16:00.000Z,Procurement,39,23.4,completed
+REQ-1184,Finance approval,2026-11-12T20:35:00.000Z,Procurement,30,18,completed
+REQ-1184,Fulfillment,2026-11-13T00:18:00.000Z,Procurement,130,91,completed
+REQ-1184,Closed,2026-11-13T00:59:00.000Z,Procurement,9,5.4,completed
+REQ-1185,Request submitted,2026-11-11T12:30:00.000Z,Finance,43,25.8,completed
+REQ-1185,Manager review,2026-11-12T07:34:00.000Z,Finance,68,40.8,completed
+REQ-1185,Finance approval,2026-11-12T20:41:00.000Z,Finance,45,27,completed
+REQ-1185,Fulfillment,2026-11-13T02:08:00.000Z,Finance,118,82.6,completed
+REQ-1185,Closed,2026-11-13T02:41:00.000Z,Finance,18,10.8,completed
+REQ-1186,Request submitted,2026-11-11T12:28:00.000Z,Operations,20,12,completed
+REQ-1186,Manager review,2026-11-12T20:03:00.000Z,Operations,39,23.4,completed
+REQ-1186,Finance approval,2026-11-15T01:17:00.000Z,Operations,41,24.6,completed
+REQ-1186,Fulfillment,2026-11-15T09:40:00.000Z,Operations,92,64.4,completed
+REQ-1186,Closed,2026-11-15T10:25:00.000Z,Operations,14,8.4,completed
+REQ-1187,Request submitted,2026-11-11T14:13:00.000Z,IT,22,13.2,completed
+REQ-1187,Manager review,2026-11-11T18:30:00.000Z,IT,47,28.2,completed
+REQ-1187,Finance approval,2026-11-13T04:01:00.000Z,IT,28,16.8,completed
+REQ-1187,Fulfillment,2026-11-13T08:52:00.000Z,IT,180,126,completed
+REQ-1187,Closed,2026-11-13T09:51:00.000Z,IT,13,7.8,completed
+REQ-1188,Request submitted,2026-11-11T19:06:00.000Z,Procurement,40,24,completed
+REQ-1188,Manager review,2026-11-11T22:53:00.000Z,Procurement,74,44.4,completed
+REQ-1188,Finance approval,2026-11-12T07:28:00.000Z,Procurement,21,12.6,completed
+REQ-1188,Manager review,2026-11-12T16:35:00.000Z,Procurement,25,15,completed
+REQ-1188,Finance approval,2026-11-13T01:18:00.000Z,Procurement,30,18,completed
+REQ-1188,Fulfillment,2026-11-13T03:31:00.000Z,Procurement,101,70.7,completed
+REQ-1188,Closed,2026-11-13T04:47:00.000Z,Procurement,12,7.2,completed
+REQ-1189,Request submitted,2026-11-12T05:48:00.000Z,Finance,23,13.8,completed
+REQ-1189,Manager review,2026-11-12T18:29:00.000Z,Finance,31,18.6,completed
+REQ-1189,Finance approval,2026-11-12T22:43:00.000Z,Finance,20,12,completed
+REQ-1189,Fulfillment,2026-11-13T05:54:00.000Z,Finance,195,136.5,completed
+REQ-1189,Closed,2026-11-13T06:40:00.000Z,Finance,13,7.8,completed
+REQ-1190,Request submitted,2026-11-12T07:13:00.000Z,Operations,38,22.8,completed
+REQ-1190,Manager review,2026-11-13T15:08:00.000Z,Operations,65,39,completed
+REQ-1190,Finance approval,2026-11-15T18:06:00.000Z,Operations,26,15.6,completed
+REQ-1190,Manager review,2026-11-15T22:28:00.000Z,Operations,25,15,completed
+REQ-1190,Finance approval,2026-11-16T07:32:00.000Z,Operations,30,18,completed
+REQ-1190,Fulfillment,2026-11-16T15:23:00.000Z,Operations,125,87.5,completed
+REQ-1190,Closed,2026-11-16T16:32:00.000Z,Operations,11,6.6,completed
+REQ-1191,Request submitted,2026-11-12T11:01:00.000Z,IT,42,25.2,completed
+REQ-1191,Manager review,2026-11-13T04:34:00.000Z,IT,45,27,completed
+REQ-1191,Finance approval,2026-11-13T18:32:00.000Z,IT,52,31.2,completed
+REQ-1191,Fulfillment,2026-11-14T02:04:00.000Z,IT,212,148.4,completed
+REQ-1191,Closed,2026-11-14T03:15:00.000Z,IT,16,9.6,completed
+REQ-1192,Request submitted,2026-11-12T16:18:00.000Z,Procurement,19,11.4,completed
+REQ-1192,Manager review,2026-11-13T06:52:00.000Z,Procurement,34,20.4,completed
+REQ-1192,Finance approval,2026-11-14T14:36:00.000Z,Procurement,32,19.2,completed
+REQ-1192,Fulfillment,2026-11-14T22:07:00.000Z,Procurement,183,128.1,completed
+REQ-1192,Closed,2026-11-14T23:31:00.000Z,Procurement,18,10.8,completed
+REQ-1193,Request submitted,2026-11-12T18:48:00.000Z,Finance,26,15.6,completed
+REQ-1193,Manager review,2026-11-13T17:01:00.000Z,Finance,44,26.4,completed
+REQ-1193,Finance approval,2026-11-14T14:32:00.000Z,Finance,19,11.4,completed
+REQ-1193,Fulfillment,2026-11-15T00:01:00.000Z,Finance,192,134.4,completed
+REQ-1193,Closed,2026-11-15T00:38:00.000Z,Finance,14,8.4,completed
+REQ-1194,Request submitted,2026-11-13T04:42:00.000Z,Operations,26,15.6,completed
+REQ-1194,Manager review,2026-11-14T11:56:00.000Z,Operations,63,37.8,completed
+REQ-1194,Finance approval,2026-11-15T22:53:00.000Z,Operations,28,16.8,completed
+REQ-1194,Fulfillment,2026-11-16T08:03:00.000Z,Operations,101,70.7,completed
+REQ-1194,Closed,2026-11-16T10:04:00.000Z,Operations,17,10.2,completed
+REQ-1195,Request submitted,2026-11-13T05:46:00.000Z,IT,39,23.4,completed
+REQ-1195,Manager review,2026-11-14T02:19:00.000Z,IT,47,28.2,completed
+REQ-1195,Finance approval,2026-11-14T10:16:00.000Z,IT,29,17.4,completed
+REQ-1195,Fulfillment,2026-11-14T17:48:00.000Z,IT,155,108.5,completed
+REQ-1195,Closed,2026-11-14T18:20:00.000Z,IT,16,9.6,completed
+REQ-1196,Request submitted,2026-11-13T11:44:00.000Z,Procurement,41,24.6,completed
+REQ-1196,Manager review,2026-11-14T10:07:00.000Z,Procurement,40,24,completed
+REQ-1196,Finance approval,2026-11-15T23:52:00.000Z,Procurement,31,18.6,pending
+REQ-1197,Request submitted,2026-11-13T18:41:00.000Z,Finance,27,16.2,completed
+REQ-1197,Manager review,2026-11-14T07:48:00.000Z,Finance,74,44.4,completed
+REQ-1197,Finance approval,2026-11-14T20:39:00.000Z,Finance,31,18.6,completed
+REQ-1197,Manager review,2026-11-15T03:11:00.000Z,Finance,25,15,completed
+REQ-1197,Finance approval,2026-11-15T20:18:00.000Z,Finance,30,18,completed
+REQ-1197,Fulfillment,2026-11-16T02:01:00.000Z,Finance,178,124.6,completed
+REQ-1197,Closed,2026-11-16T02:23:00.000Z,Finance,9,5.4,completed
+REQ-1198,Request submitted,2026-11-14T02:11:00.000Z,Operations,23,13.8,completed
+REQ-1198,Manager review,2026-11-14T10:40:00.000Z,Operations,52,31.2,completed
+REQ-1198,Finance approval,2026-11-15T19:56:00.000Z,Operations,53,31.8,completed
+REQ-1198,Fulfillment,2026-11-16T01:37:00.000Z,Operations,195,136.5,completed
+REQ-1198,Closed,2026-11-16T03:43:00.000Z,Operations,16,9.6,completed
+REQ-1199,Request submitted,2026-11-14T04:18:00.000Z,IT,16,9.6,completed
+REQ-1199,Manager review,2026-11-15T01:57:00.000Z,IT,53,31.8,completed
+REQ-1199,Finance approval,2026-11-16T17:04:00.000Z,IT,42,25.2,completed
+REQ-1199,Fulfillment,2026-11-16T23:16:00.000Z,IT,188,131.6,completed
+REQ-1199,Closed,2026-11-17T00:41:00.000Z,IT,7,4.2,completed
+REQ-1200,Request submitted,2026-11-14T06:15:00.000Z,Procurement,26,15.6,completed
+REQ-1200,Manager review,2026-11-15T03:12:00.000Z,Procurement,48,28.8,completed
+REQ-1200,Finance approval,2026-11-15T16:59:00.000Z,Procurement,52,31.2,completed
+REQ-1200,Fulfillment,2026-11-16T01:05:00.000Z,Procurement,117,81.9,completed
+REQ-1200,Closed,2026-11-16T01:38:00.000Z,Procurement,16,9.6,completed
+REQ-1201,Request submitted,2026-11-14T12:28:00.000Z,Finance,23,13.8,completed
+REQ-1201,Manager review,2026-11-15T07:06:00.000Z,Finance,69,41.4,completed
+REQ-1201,Finance approval,2026-11-16T07:43:00.000Z,Finance,46,27.6,completed
+REQ-1201,Fulfillment,2026-11-16T16:54:00.000Z,Finance,179,125.3,completed
+REQ-1201,Closed,2026-11-16T17:45:00.000Z,Finance,8,4.8,completed
+REQ-1202,Request submitted,2026-11-14T20:30:00.000Z,Operations,23,13.8,completed
+REQ-1202,Manager review,2026-11-15T18:00:00.000Z,Operations,36,21.6,completed
+REQ-1202,Finance approval,2026-11-17T21:41:00.000Z,Operations,34,20.4,completed
+REQ-1202,Fulfillment,2026-11-18T03:46:00.000Z,Operations,113,79.1,completed
+REQ-1202,Closed,2026-11-18T05:56:00.000Z,Operations,13,7.8,completed
+REQ-1203,Request submitted,2026-11-15T03:08:00.000Z,IT,42,25.2,completed
+REQ-1203,Manager review,2026-11-15T20:25:00.000Z,IT,67,40.2,completed
+REQ-1203,Finance approval,2026-11-16T21:22:00.000Z,IT,25,15,completed
+REQ-1203,Fulfillment,2026-11-17T01:32:00.000Z,IT,123,86.1,completed
+REQ-1203,Closed,2026-11-17T02:42:00.000Z,IT,10,6,completed
+REQ-1204,Request submitted,2026-11-15T06:23:00.000Z,Procurement,24,14.4,completed
+REQ-1204,Manager review,2026-11-15T15:23:00.000Z,Procurement,68,40.8,completed
+REQ-1204,Finance approval,2026-11-16T18:30:00.000Z,Procurement,20,12,completed
+REQ-1204,Fulfillment,2026-11-16T23:06:00.000Z,Procurement,183,128.1,completed
+REQ-1204,Closed,2026-11-16T23:48:00.000Z,Procurement,16,9.6,completed
+REQ-1205,Request submitted,2026-11-15T05:53:00.000Z,Finance,20,12,completed
+REQ-1205,Manager review,2026-11-16T00:15:00.000Z,Finance,52,31.2,completed
+REQ-1205,Finance approval,2026-11-16T10:50:00.000Z,Finance,26,15.6,completed
+REQ-1205,Fulfillment,2026-11-16T16:33:00.000Z,Finance,86,60.2,completed
+REQ-1205,Closed,2026-11-16T17:26:00.000Z,Finance,7,4.2,completed
+REQ-1206,Request submitted,2026-11-15T17:06:00.000Z,Operations,35,21,completed
+REQ-1206,Manager review,2026-11-16T01:56:00.000Z,Operations,65,39,completed
+REQ-1206,Finance approval,2026-11-18T07:42:00.000Z,Operations,45,27,pending
+REQ-1207,Request submitted,2026-11-15T16:07:00.000Z,IT,36,21.6,completed
+REQ-1207,Manager review,2026-11-16T15:58:00.000Z,IT,26,15.6,completed
+REQ-1207,Finance approval,2026-11-18T01:33:00.000Z,IT,41,24.6,completed
+REQ-1207,Fulfillment,2026-11-18T11:49:00.000Z,IT,193,135.1,completed
+REQ-1207,Closed,2026-11-18T12:34:00.000Z,IT,16,9.6,completed
+REQ-1208,Request submitted,2026-11-15T22:25:00.000Z,Procurement,29,17.4,completed
+REQ-1208,Manager review,2026-11-16T13:58:00.000Z,Procurement,59,35.4,completed
+REQ-1208,Finance approval,2026-11-17T00:03:00.000Z,Procurement,50,30,cancelled
+REQ-1209,Request submitted,2026-11-16T01:04:00.000Z,Finance,43,25.8,completed
+REQ-1209,Manager review,2026-11-16T08:55:00.000Z,Finance,56,33.6,completed
+REQ-1209,Finance approval,2026-11-16T17:14:00.000Z,Finance,43,25.8,pending
+REQ-1210,Request submitted,2026-11-16T13:37:00.000Z,Operations,31,18.6,completed
+REQ-1210,Manager review,2026-11-17T04:52:00.000Z,Operations,67,40.2,completed
+REQ-1210,Finance approval,2026-11-17T18:10:00.000Z,Operations,20,12,completed
+REQ-1210,Fulfillment,2026-11-18T03:20:00.000Z,Operations,208,145.6,completed
+REQ-1210,Closed,2026-11-18T04:00:00.000Z,Operations,16,9.6,completed
+REQ-1211,Request submitted,2026-11-16T14:33:00.000Z,IT,21,12.6,completed
+REQ-1211,Manager review,2026-11-16T21:04:00.000Z,IT,61,36.6,completed
+REQ-1211,Finance approval,2026-11-17T07:57:00.000Z,IT,29,17.4,completed
+REQ-1211,Fulfillment,2026-11-17T16:09:00.000Z,IT,86,60.2,completed
+REQ-1211,Closed,2026-11-17T17:05:00.000Z,IT,8,4.8,completed
+REQ-1212,Request submitted,2026-11-16T20:07:00.000Z,Procurement,31,18.6,completed
+REQ-1212,Manager review,2026-11-16T23:14:00.000Z,Procurement,68,40.8,completed
+REQ-1212,Finance approval,2026-11-17T17:02:00.000Z,Procurement,35,21,completed
+REQ-1212,Fulfillment,2026-11-18T00:56:00.000Z,Procurement,197,137.9,completed
+REQ-1212,Closed,2026-11-18T02:20:00.000Z,Procurement,9,5.4,completed
+REQ-1213,Request submitted,2026-11-16T20:30:00.000Z,Finance,34,20.4,completed
+REQ-1213,Manager review,2026-11-17T05:26:00.000Z,Finance,31,18.6,completed
+REQ-1213,Finance approval,2026-11-18T08:30:00.000Z,Finance,42,25.2,completed
+REQ-1213,Fulfillment,2026-11-18T15:49:00.000Z,Finance,143,100.1,completed
+REQ-1213,Closed,2026-11-18T17:04:00.000Z,Finance,15,9,completed
+REQ-1214,Request submitted,2026-11-17T00:52:00.000Z,Operations,36,21.6,completed
+REQ-1214,Manager review,2026-11-17T22:44:00.000Z,Operations,33,19.8,completed
+REQ-1214,Finance approval,2026-11-20T01:04:00.000Z,Operations,54,32.4,completed
+REQ-1214,Fulfillment,2026-11-20T10:14:00.000Z,Operations,132,92.4,completed
+REQ-1214,Closed,2026-11-20T10:56:00.000Z,Operations,11,6.6,completed
+REQ-1215,Request submitted,2026-11-17T13:20:00.000Z,IT,27,16.2,completed
+REQ-1215,Manager review,2026-11-17T23:31:00.000Z,IT,67,40.2,completed
+REQ-1215,Finance approval,2026-11-19T03:28:00.000Z,IT,40,24,completed
+REQ-1215,Fulfillment,2026-11-19T13:55:00.000Z,IT,190,133,completed
+REQ-1215,Closed,2026-11-19T14:34:00.000Z,IT,8,4.8,completed
+REQ-1216,Request submitted,2026-11-17T16:44:00.000Z,Procurement,35,21,completed
+REQ-1216,Manager review,2026-11-17T21:06:00.000Z,Procurement,34,20.4,completed
+REQ-1216,Finance approval,2026-11-18T15:06:00.000Z,Procurement,23,13.8,completed
+REQ-1216,Fulfillment,2026-11-18T21:57:00.000Z,Procurement,208,145.6,completed
+REQ-1216,Closed,2026-11-18T22:35:00.000Z,Procurement,11,6.6,completed
+REQ-1217,Request submitted,2026-11-17T22:55:00.000Z,Finance,21,12.6,completed
+REQ-1217,Manager review,2026-11-18T12:19:00.000Z,Finance,70,42,completed
+REQ-1217,Finance approval,2026-11-19T20:50:00.000Z,Finance,29,17.4,completed
+REQ-1217,Fulfillment,2026-11-20T03:51:00.000Z,Finance,87,60.9,completed
+REQ-1217,Closed,2026-11-20T04:42:00.000Z,Finance,10,6,completed
+REQ-1218,Request submitted,2026-11-18T03:38:00.000Z,Operations,33,19.8,completed
+REQ-1218,Manager review,2026-11-18T11:13:00.000Z,Operations,53,31.8,completed
+REQ-1218,Finance approval,2026-11-20T13:19:00.000Z,Operations,46,27.6,completed
+REQ-1218,Manager review,2026-11-21T00:29:00.000Z,Operations,25,15,completed
+REQ-1218,Finance approval,2026-11-21T11:56:00.000Z,Operations,30,18,completed
+REQ-1218,Fulfillment,2026-11-21T17:13:00.000Z,Operations,82,57.4,completed
+REQ-1218,Closed,2026-11-21T18:30:00.000Z,Operations,16,9.6,completed
+REQ-1219,Request submitted,2026-11-18T08:52:00.000Z,IT,29,17.4,completed
+REQ-1219,Manager review,2026-11-19T02:22:00.000Z,IT,31,18.6,completed
+REQ-1219,Finance approval,2026-11-20T07:10:00.000Z,IT,27,16.2,completed
+REQ-1219,Fulfillment,2026-11-20T12:54:00.000Z,IT,168,117.6,completed
+REQ-1219,Closed,2026-11-20T14:00:00.000Z,IT,11,6.6,completed
+REQ-1220,Request submitted,2026-11-18T12:10:00.000Z,Procurement,19,11.4,completed
+REQ-1220,Manager review,2026-11-18T16:04:00.000Z,Procurement,60,36,completed
+REQ-1220,Finance approval,2026-11-19T23:37:00.000Z,Procurement,46,27.6,completed
+REQ-1220,Fulfillment,2026-11-20T06:21:00.000Z,Procurement,98,68.6,completed
+REQ-1220,Closed,2026-11-20T07:14:00.000Z,Procurement,7,4.2,completed
+REQ-1221,Request submitted,2026-11-18T12:26:00.000Z,Finance,31,18.6,completed
+REQ-1221,Manager review,2026-11-19T01:28:00.000Z,Finance,67,40.2,completed
+REQ-1221,Finance approval,2026-11-19T13:19:00.000Z,Finance,34,20.4,cancelled
+REQ-1222,Request submitted,2026-11-18T18:06:00.000Z,Operations,34,20.4,completed
+REQ-1222,Manager review,2026-11-18T22:08:00.000Z,Operations,49,29.4,completed
+REQ-1222,Finance approval,2026-11-21T00:46:00.000Z,Operations,32,19.2,completed
+REQ-1222,Fulfillment,2026-11-21T11:02:00.000Z,Operations,152,106.4,completed
+REQ-1222,Closed,2026-11-21T12:31:00.000Z,Operations,13,7.8,completed
+REQ-1223,Request submitted,2026-11-18T22:38:00.000Z,IT,32,19.2,completed
+REQ-1223,Manager review,2026-11-19T10:56:00.000Z,IT,38,22.8,completed
+REQ-1223,Finance approval,2026-11-20T15:00:00.000Z,IT,30,18,completed
+REQ-1223,Fulfillment,2026-11-20T23:18:00.000Z,IT,88,61.6,completed
+REQ-1223,Closed,2026-11-20T23:52:00.000Z,IT,12,7.2,completed
+REQ-1224,Request submitted,2026-11-19T03:04:00.000Z,Procurement,21,12.6,completed
+REQ-1224,Manager review,2026-11-19T11:22:00.000Z,Procurement,46,27.6,completed
+REQ-1224,Finance approval,2026-11-19T23:55:00.000Z,Procurement,21,12.6,completed
+REQ-1224,Fulfillment,2026-11-20T05:29:00.000Z,Procurement,158,110.6,completed
+REQ-1224,Closed,2026-11-20T06:30:00.000Z,Procurement,10,6,completed
+REQ-1225,Request submitted,2026-11-19T06:51:00.000Z,Finance,38,22.8,completed
+REQ-1225,Manager review,2026-11-19T10:53:00.000Z,Finance,67,40.2,completed
+REQ-1225,Finance approval,2026-11-20T11:55:00.000Z,Finance,27,16.2,completed
+REQ-1225,Fulfillment,2026-11-20T16:49:00.000Z,Finance,107,74.9,completed
+REQ-1225,Closed,2026-11-20T17:49:00.000Z,Finance,15,9,completed
+REQ-1226,Request submitted,2026-11-19T16:53:00.000Z,Operations,35,21,completed
+REQ-1226,Manager review,2026-11-20T22:52:00.000Z,Operations,64,38.4,completed
+REQ-1226,Finance approval,2026-11-21T13:35:00.000Z,Operations,54,32.4,completed
+REQ-1226,Fulfillment,2026-11-21T20:59:00.000Z,Operations,116,81.2,completed
+REQ-1226,Closed,2026-11-21T22:40:00.000Z,Operations,12,7.2,completed
+REQ-1227,Request submitted,2026-11-19T13:16:00.000Z,IT,21,12.6,completed
+REQ-1227,Manager review,2026-11-19T23:13:00.000Z,IT,69,41.4,completed
+REQ-1227,Finance approval,2026-11-21T04:04:00.000Z,IT,29,17.4,completed
+REQ-1227,Fulfillment,2026-11-21T07:44:00.000Z,IT,106,74.2,completed
+REQ-1227,Closed,2026-11-21T09:11:00.000Z,IT,8,4.8,completed
+REQ-1228,Request submitted,2026-11-19T19:31:00.000Z,Procurement,32,19.2,completed
+REQ-1228,Manager review,2026-11-20T15:44:00.000Z,Procurement,45,27,completed
+REQ-1228,Finance approval,2026-11-21T03:00:00.000Z,Procurement,47,28.2,completed
+REQ-1228,Manager review,2026-11-21T10:39:00.000Z,Procurement,25,15,completed
+REQ-1228,Finance approval,2026-11-21T21:30:00.000Z,Procurement,30,18,completed
+REQ-1228,Fulfillment,2026-11-22T00:24:00.000Z,Procurement,88,61.6,completed
+REQ-1228,Closed,2026-11-22T01:47:00.000Z,Procurement,15,9,completed
+REQ-1229,Request submitted,2026-11-20T05:53:00.000Z,Finance,29,17.4,completed
+REQ-1229,Manager review,2026-11-20T10:03:00.000Z,Finance,29,17.4,completed
+REQ-1229,Finance approval,2026-11-21T12:03:00.000Z,Finance,26,15.6,completed
+REQ-1229,Fulfillment,2026-11-21T19:23:00.000Z,Finance,161,112.7,completed
+REQ-1229,Closed,2026-11-21T20:35:00.000Z,Finance,9,5.4,completed
+REQ-1230,Request submitted,2026-11-20T13:37:00.000Z,Operations,41,24.6,completed
+REQ-1230,Manager review,2026-11-21T03:14:00.000Z,Operations,43,25.8,completed
+REQ-1230,Finance approval,2026-11-22T10:02:00.000Z,Operations,28,16.8,completed
+REQ-1230,Fulfillment,2026-11-22T16:04:00.000Z,Operations,93,65.1,completed
+REQ-1230,Closed,2026-11-22T16:37:00.000Z,Operations,12,7.2,completed
+REQ-1231,Request submitted,2026-11-20T10:10:00.000Z,IT,26,15.6,completed
+REQ-1231,Manager review,2026-11-21T06:41:00.000Z,IT,41,24.6,completed
+REQ-1231,Finance approval,2026-11-22T20:49:00.000Z,IT,50,30,completed
+REQ-1231,Fulfillment,2026-11-23T02:22:00.000Z,IT,115,80.5,completed
+REQ-1231,Closed,2026-11-23T03:45:00.000Z,IT,15,9,completed
+REQ-1232,Request submitted,2026-11-20T16:42:00.000Z,Procurement,24,14.4,completed
+REQ-1232,Manager review,2026-11-21T00:55:00.000Z,Procurement,34,20.4,completed
+REQ-1232,Finance approval,2026-11-21T10:33:00.000Z,Procurement,42,25.2,completed
+REQ-1232,Fulfillment,2026-11-21T17:19:00.000Z,Procurement,95,66.5,completed
+REQ-1232,Closed,2026-11-21T18:42:00.000Z,Procurement,15,9,completed
+REQ-1233,Request submitted,2026-11-20T20:03:00.000Z,Finance,38,22.8,completed
+REQ-1233,Manager review,2026-11-21T18:37:00.000Z,Finance,38,22.8,completed
+REQ-1233,Finance approval,2026-11-22T17:25:00.000Z,Finance,34,20.4,completed
+REQ-1233,Fulfillment,2026-11-22T22:20:00.000Z,Finance,99,69.3,completed
+REQ-1233,Closed,2026-11-22T22:54:00.000Z,Finance,11,6.6,completed
+REQ-1234,Request submitted,2026-11-21T03:55:00.000Z,Operations,30,18,completed
+REQ-1234,Manager review,2026-11-21T07:41:00.000Z,Operations,34,20.4,completed
+REQ-1234,Finance approval,2026-11-23T00:22:00.000Z,Operations,54,32.4,completed
+REQ-1234,Fulfillment,2026-11-23T06:18:00.000Z,Operations,201,140.7,completed
+REQ-1234,Closed,2026-11-23T07:20:00.000Z,Operations,13,7.8,completed
+REQ-1235,Request submitted,2026-11-21T12:31:00.000Z,IT,28,16.8,completed
+REQ-1235,Manager review,2026-11-21T22:26:00.000Z,IT,49,29.4,completed
+REQ-1235,Finance approval,2026-11-23T06:50:00.000Z,IT,37,22.2,completed
+REQ-1235,Fulfillment,2026-11-23T15:27:00.000Z,IT,80,56,completed
+REQ-1235,Closed,2026-11-23T17:01:00.000Z,IT,13,7.8,completed
+REQ-1236,Request submitted,2026-11-21T17:55:00.000Z,Procurement,40,24,completed
+REQ-1236,Manager review,2026-11-22T02:39:00.000Z,Procurement,36,21.6,completed
+REQ-1236,Finance approval,2026-11-22T07:22:00.000Z,Procurement,40,24,completed
+REQ-1236,Fulfillment,2026-11-22T14:24:00.000Z,Procurement,127,88.9,completed
+REQ-1236,Closed,2026-11-22T15:40:00.000Z,Procurement,11,6.6,completed
+REQ-1237,Request submitted,2026-11-21T19:35:00.000Z,Finance,31,18.6,completed
+REQ-1237,Manager review,2026-11-22T17:02:00.000Z,Finance,30,18,completed
+REQ-1237,Finance approval,2026-11-23T16:47:00.000Z,Finance,48,28.8,completed
+REQ-1237,Fulfillment,2026-11-23T19:54:00.000Z,Finance,119,83.3,completed
+REQ-1237,Closed,2026-11-23T21:02:00.000Z,Finance,14,8.4,completed
+REQ-1238,Request submitted,2026-11-21T17:58:00.000Z,Operations,16,9.6,completed
+REQ-1238,Manager review,2026-11-22T23:05:00.000Z,Operations,70,42,completed
+REQ-1238,Finance approval,2026-11-23T20:18:00.000Z,Operations,31,18.6,completed
+REQ-1238,Manager review,2026-11-24T03:48:00.000Z,Operations,25,15,completed
+REQ-1238,Finance approval,2026-11-24T16:40:00.000Z,Operations,30,18,completed
+REQ-1238,Fulfillment,2026-11-24T22:07:00.000Z,Operations,142,99.4,completed
+REQ-1238,Closed,2026-11-24T23:41:00.000Z,Operations,14,8.4,completed
+REQ-1239,Request submitted,2026-11-22T07:51:00.000Z,IT,17,10.2,completed
+REQ-1239,Manager review,2026-11-23T05:37:00.000Z,IT,57,34.2,completed
+REQ-1239,Finance approval,2026-11-24T12:41:00.000Z,IT,26,15.6,completed
+REQ-1239,Fulfillment,2026-11-24T18:35:00.000Z,IT,198,138.6,completed
+REQ-1239,Closed,2026-11-24T19:05:00.000Z,IT,18,10.8,completed
+REQ-1240,Request submitted,2026-11-22T10:00:00.000Z,Procurement,36,21.6,completed
+REQ-1240,Manager review,2026-11-22T15:53:00.000Z,Procurement,53,31.8,completed
+REQ-1240,Finance approval,2026-11-23T07:51:00.000Z,Procurement,35,21,completed
+REQ-1240,Fulfillment,2026-11-23T12:23:00.000Z,Procurement,83,58.1,completed
+REQ-1240,Closed,2026-11-23T13:57:00.000Z,Procurement,12,7.2,completed
+REQ-1241,Request submitted,2026-11-22T14:05:00.000Z,Finance,33,19.8,completed
+REQ-1241,Manager review,2026-11-23T03:10:00.000Z,Finance,29,17.4,completed
+REQ-1241,Finance approval,2026-11-24T17:31:00.000Z,Finance,51,30.6,completed
+REQ-1241,Fulfillment,2026-11-24T21:51:00.000Z,Finance,196,137.2,completed
+REQ-1241,Closed,2026-11-24T23:10:00.000Z,Finance,7,4.2,completed
+REQ-1242,Request submitted,2026-11-22T18:08:00.000Z,Operations,34,20.4,completed
+REQ-1242,Manager review,2026-11-23T15:35:00.000Z,Operations,61,36.6,completed
+REQ-1242,Finance approval,2026-11-24T18:27:00.000Z,Operations,23,13.8,completed
+REQ-1242,Fulfillment,2026-11-25T03:14:00.000Z,Operations,101,70.7,completed
+REQ-1242,Closed,2026-11-25T04:00:00.000Z,Operations,18,10.8,completed
+REQ-1243,Request submitted,2026-11-23T03:53:00.000Z,IT,26,15.6,completed
+REQ-1243,Manager review,2026-11-23T20:40:00.000Z,IT,29,17.4,completed
+REQ-1243,Finance approval,2026-11-24T19:47:00.000Z,IT,43,25.8,completed
+REQ-1243,Fulfillment,2026-11-25T02:05:00.000Z,IT,160,112,completed
+REQ-1243,Closed,2026-11-25T03:42:00.000Z,IT,13,7.8,completed
+REQ-1244,Request submitted,2026-11-23T04:49:00.000Z,Procurement,26,15.6,completed
+REQ-1244,Manager review,2026-11-23T21:20:00.000Z,Procurement,67,40.2,completed
+REQ-1244,Finance approval,2026-11-24T07:09:00.000Z,Procurement,49,29.4,completed
+REQ-1244,Fulfillment,2026-11-24T14:25:00.000Z,Procurement,96,67.2,completed
+REQ-1244,Closed,2026-11-24T15:25:00.000Z,Procurement,10,6,completed
+REQ-1245,Request submitted,2026-11-23T04:23:00.000Z,Finance,33,19.8,completed
+REQ-1245,Manager review,2026-11-24T00:00:00.000Z,Finance,50,30,completed
+REQ-1245,Finance approval,2026-11-25T10:21:00.000Z,Finance,52,31.2,cancelled
+REQ-1246,Request submitted,2026-11-23T09:09:00.000Z,Operations,38,22.8,completed
+REQ-1246,Manager review,2026-11-24T13:49:00.000Z,Operations,74,44.4,completed
+REQ-1246,Finance approval,2026-11-25T02:15:00.000Z,Operations,51,30.6,completed
+REQ-1246,Fulfillment,2026-11-25T11:23:00.000Z,Operations,99,69.3,completed
+REQ-1246,Closed,2026-11-25T11:50:00.000Z,Operations,14,8.4,completed
+REQ-1247,Request submitted,2026-11-23T14:03:00.000Z,IT,39,23.4,completed
+REQ-1247,Manager review,2026-11-23T18:03:00.000Z,IT,43,25.8,completed
+REQ-1247,Finance approval,2026-11-25T03:05:00.000Z,IT,37,22.2,completed
+REQ-1247,Fulfillment,2026-11-25T07:11:00.000Z,IT,176,123.2,completed
+REQ-1247,Closed,2026-11-25T08:36:00.000Z,IT,14,8.4,completed
+REQ-1248,Request submitted,2026-11-24T01:22:00.000Z,Procurement,26,15.6,completed
+REQ-1248,Manager review,2026-11-24T16:08:00.000Z,Procurement,54,32.4,completed
+REQ-1248,Finance approval,2026-11-25T22:20:00.000Z,Procurement,52,31.2,completed
+REQ-1248,Fulfillment,2026-11-26T06:08:00.000Z,Procurement,138,96.6,completed
+REQ-1248,Closed,2026-11-26T07:28:00.000Z,Procurement,11,6.6,completed
+REQ-1249,Request submitted,2026-11-24T02:38:00.000Z,Finance,43,25.8,completed
+REQ-1249,Manager review,2026-11-25T00:24:00.000Z,Finance,56,33.6,completed
+REQ-1249,Finance approval,2026-11-26T15:15:00.000Z,Finance,24,14.4,completed
+REQ-1249,Fulfillment,2026-11-26T22:23:00.000Z,Finance,137,95.9,completed
+REQ-1249,Closed,2026-11-26T23:03:00.000Z,Finance,14,8.4,completed
+REQ-1250,Request submitted,2026-11-24T09:07:00.000Z,Operations,26,15.6,completed
+REQ-1250,Manager review,2026-11-25T14:30:00.000Z,Operations,74,44.4,completed
+REQ-1250,Finance approval,2026-11-27T02:24:00.000Z,Operations,23,13.8,completed
+REQ-1250,Fulfillment,2026-11-27T10:58:00.000Z,Operations,114,79.8,completed
+REQ-1250,Closed,2026-11-27T11:54:00.000Z,Operations,13,7.8,completed
+REQ-1251,Request submitted,2026-11-24T11:08:00.000Z,IT,36,21.6,completed
+REQ-1251,Manager review,2026-11-24T21:57:00.000Z,IT,33,19.8,completed
+REQ-1251,Finance approval,2026-11-26T00:00:00.000Z,IT,52,31.2,completed
+REQ-1251,Fulfillment,2026-11-26T06:44:00.000Z,IT,95,66.5,completed
+REQ-1251,Closed,2026-11-26T07:55:00.000Z,IT,13,7.8,completed
+REQ-1252,Request submitted,2026-11-24T21:05:00.000Z,Procurement,27,16.2,completed
+REQ-1252,Manager review,2026-11-25T06:34:00.000Z,Procurement,27,16.2,completed
+REQ-1252,Finance approval,2026-11-26T05:53:00.000Z,Procurement,25,15,completed
+REQ-1252,Fulfillment,2026-11-26T12:41:00.000Z,Procurement,130,91,completed
+REQ-1252,Closed,2026-11-26T13:10:00.000Z,Procurement,18,10.8,completed
+REQ-1253,Request submitted,2026-11-24T22:39:00.000Z,Finance,17,10.2,completed
+REQ-1253,Manager review,2026-11-25T16:01:00.000Z,Finance,32,19.2,completed
+REQ-1253,Finance approval,2026-11-26T11:55:00.000Z,Finance,32,19.2,completed
+REQ-1253,Fulfillment,2026-11-26T20:41:00.000Z,Finance,183,128.1,completed
+REQ-1253,Closed,2026-11-26T21:26:00.000Z,Finance,13,7.8,completed
+REQ-1254,Request submitted,2026-11-25T00:25:00.000Z,Operations,25,15,completed
+REQ-1254,Manager review,2026-11-25T06:16:00.000Z,Operations,68,40.8,completed
+REQ-1254,Finance approval,2026-11-27T00:15:00.000Z,Operations,43,25.8,completed
+REQ-1254,Fulfillment,2026-11-27T11:10:00.000Z,Operations,178,124.6,completed
+REQ-1254,Closed,2026-11-27T11:45:00.000Z,Operations,14,8.4,completed
+REQ-1255,Request submitted,2026-11-25T07:43:00.000Z,IT,41,24.6,completed
+REQ-1255,Manager review,2026-11-26T09:46:00.000Z,IT,32,19.2,completed
+REQ-1255,Finance approval,2026-11-28T00:20:00.000Z,IT,43,25.8,completed
+REQ-1255,Fulfillment,2026-11-28T09:59:00.000Z,IT,147,102.9,completed
+REQ-1255,Closed,2026-11-28T11:12:00.000Z,IT,17,10.2,completed
+REQ-1256,Request submitted,2026-11-25T16:46:00.000Z,Procurement,34,20.4,completed
+REQ-1256,Manager review,2026-11-26T06:27:00.000Z,Procurement,52,31.2,completed
+REQ-1256,Finance approval,2026-11-26T23:15:00.000Z,Procurement,32,19.2,pending
+REQ-1257,Request submitted,2026-11-25T22:20:00.000Z,Finance,37,22.2,completed
+REQ-1257,Manager review,2026-11-26T10:52:00.000Z,Finance,69,41.4,completed
+REQ-1257,Finance approval,2026-11-26T16:31:00.000Z,Finance,28,16.8,cancelled
+REQ-1258,Request submitted,2026-11-25T19:34:00.000Z,Operations,34,20.4,completed
+REQ-1258,Manager review,2026-11-26T02:44:00.000Z,Operations,50,30,completed
+REQ-1258,Finance approval,2026-11-26T10:04:00.000Z,Operations,44,26.4,completed
+REQ-1258,Fulfillment,2026-11-26T13:12:00.000Z,Operations,94,65.8,completed
+REQ-1258,Closed,2026-11-26T15:01:00.000Z,Operations,17,10.2,completed
+REQ-1259,Request submitted,2026-11-26T06:08:00.000Z,IT,36,21.6,completed
+REQ-1259,Manager review,2026-11-27T04:17:00.000Z,IT,44,26.4,completed
+REQ-1259,Finance approval,2026-11-28T12:17:00.000Z,IT,42,25.2,completed
+REQ-1259,Fulfillment,2026-11-28T18:04:00.000Z,IT,187,130.9,completed
+REQ-1259,Closed,2026-11-28T19:57:00.000Z,IT,15,9,completed
+REQ-1260,Request submitted,2026-11-26T09:38:00.000Z,Procurement,33,19.8,completed
+REQ-1260,Manager review,2026-11-27T00:24:00.000Z,Procurement,67,40.2,completed
+REQ-1260,Finance approval,2026-11-28T00:21:00.000Z,Procurement,49,29.4,completed
+REQ-1260,Fulfillment,2026-11-28T06:44:00.000Z,Procurement,198,138.6,completed
+REQ-1260,Closed,2026-11-28T07:37:00.000Z,Procurement,8,4.8,completed
+REQ-1261,Request submitted,2026-11-26T13:50:00.000Z,Finance,19,11.4,completed
+REQ-1261,Manager review,2026-11-27T10:37:00.000Z,Finance,49,29.4,completed
+REQ-1261,Finance approval,2026-11-28T23:10:00.000Z,Finance,26,15.6,completed
+REQ-1261,Fulfillment,2026-11-29T05:35:00.000Z,Finance,218,152.6,completed
+REQ-1261,Closed,2026-11-29T05:57:00.000Z,Finance,8,4.8,completed
+REQ-1262,Request submitted,2026-11-26T13:53:00.000Z,Operations,21,12.6,completed
+REQ-1262,Manager review,2026-11-26T23:13:00.000Z,Operations,27,16.2,completed
+REQ-1262,Finance approval,2026-11-29T01:29:00.000Z,Operations,30,18,completed
+REQ-1262,Manager review,2026-11-29T11:15:00.000Z,Operations,25,15,completed
+REQ-1262,Finance approval,2026-11-29T22:37:00.000Z,Operations,30,18,completed
+REQ-1262,Fulfillment,2026-11-30T11:02:00.000Z,Operations,223,156.1,completed
+REQ-1262,Closed,2026-11-30T11:55:00.000Z,Operations,12,7.2,completed
+REQ-1263,Request submitted,2026-11-26T22:40:00.000Z,IT,22,13.2,completed
+REQ-1263,Manager review,2026-11-27T21:20:00.000Z,IT,63,37.8,completed
+REQ-1263,Finance approval,2026-11-29T05:29:00.000Z,IT,40,24,cancelled
+REQ-1264,Request submitted,2026-11-27T03:36:00.000Z,Procurement,26,15.6,completed
+REQ-1264,Manager review,2026-11-27T14:53:00.000Z,Procurement,40,24,completed
+REQ-1264,Finance approval,2026-11-28T01:36:00.000Z,Procurement,30,18,completed
+REQ-1264,Fulfillment,2026-11-28T06:22:00.000Z,Procurement,222,155.4,completed
+REQ-1264,Closed,2026-11-28T07:30:00.000Z,Procurement,14,8.4,completed
+REQ-1265,Request submitted,2026-11-27T11:53:00.000Z,Finance,28,16.8,completed
+REQ-1265,Manager review,2026-11-27T20:09:00.000Z,Finance,29,17.4,completed
+REQ-1265,Finance approval,2026-11-28T00:13:00.000Z,Finance,40,24,completed
+REQ-1265,Fulfillment,2026-11-28T04:43:00.000Z,Finance,168,117.6,completed
+REQ-1265,Closed,2026-11-28T05:55:00.000Z,Finance,9,5.4,completed
+REQ-1266,Request submitted,2026-11-27T09:41:00.000Z,Operations,41,24.6,completed
+REQ-1266,Manager review,2026-11-27T17:11:00.000Z,Operations,65,39,completed
+REQ-1266,Finance approval,2026-11-28T03:19:00.000Z,Operations,32,19.2,completed
+REQ-1266,Fulfillment,2026-11-28T12:10:00.000Z,Operations,168,117.6,completed
+REQ-1266,Closed,2026-11-28T12:29:00.000Z,Operations,10,6,completed
+REQ-1267,Request submitted,2026-11-27T21:53:00.000Z,IT,24,14.4,completed
+REQ-1267,Manager review,2026-11-28T10:20:00.000Z,IT,70,42,completed
+REQ-1267,Finance approval,2026-11-30T07:27:00.000Z,IT,45,27,completed
+REQ-1267,Fulfillment,2026-11-30T16:23:00.000Z,IT,115,80.5,completed
+REQ-1267,Closed,2026-11-30T17:48:00.000Z,IT,8,4.8,completed
+REQ-1268,Request submitted,2026-11-28T03:34:00.000Z,Procurement,33,19.8,completed
+REQ-1268,Manager review,2026-11-28T06:13:00.000Z,Procurement,35,21,completed
+REQ-1268,Finance approval,2026-11-28T11:27:00.000Z,Procurement,27,16.2,completed
+REQ-1268,Manager review,2026-11-28T22:09:00.000Z,Procurement,25,15,completed
+REQ-1268,Finance approval,2026-11-29T12:27:00.000Z,Procurement,30,18,completed
+REQ-1268,Fulfillment,2026-11-29T19:45:00.000Z,Procurement,112,78.4,completed
+REQ-1268,Closed,2026-11-29T20:14:00.000Z,Procurement,9,5.4,completed
+REQ-1269,Request submitted,2026-11-28T06:07:00.000Z,Finance,25,15,completed
+REQ-1269,Manager review,2026-11-28T19:43:00.000Z,Finance,39,23.4,completed
+REQ-1269,Finance approval,2026-11-28T23:41:00.000Z,Finance,23,13.8,completed
+REQ-1269,Fulfillment,2026-11-29T03:09:00.000Z,Finance,103,72.1,completed
+REQ-1269,Closed,2026-11-29T04:14:00.000Z,Finance,13,7.8,completed
+REQ-1270,Request submitted,2026-11-28T05:19:00.000Z,Operations,33,19.8,completed
+REQ-1270,Manager review,2026-11-29T01:03:00.000Z,Operations,57,34.2,completed
+REQ-1270,Finance approval,2026-11-30T06:18:00.000Z,Operations,46,27.6,completed
+REQ-1270,Fulfillment,2026-11-30T11:15:00.000Z,Operations,190,133,completed
+REQ-1270,Closed,2026-11-30T12:07:00.000Z,Operations,15,9,completed
+REQ-1271,Request submitted,2026-11-28T11:48:00.000Z,IT,23,13.8,completed
+REQ-1271,Manager review,2026-11-28T20:40:00.000Z,IT,43,25.8,completed
+REQ-1271,Finance approval,2026-11-29T18:57:00.000Z,IT,28,16.8,completed
+REQ-1271,Fulfillment,2026-11-30T05:58:00.000Z,IT,222,155.4,completed
+REQ-1271,Closed,2026-11-30T07:12:00.000Z,IT,12,7.2,completed
+REQ-1272,Request submitted,2026-11-28T13:27:00.000Z,Procurement,37,22.2,completed
+REQ-1272,Manager review,2026-11-28T23:43:00.000Z,Procurement,42,25.2,completed
+REQ-1272,Finance approval,2026-11-29T20:27:00.000Z,Procurement,31,18.6,completed
+REQ-1272,Fulfillment,2026-11-29T23:15:00.000Z,Procurement,127,88.9,completed
+REQ-1272,Closed,2026-11-29T23:40:00.000Z,Procurement,13,7.8,completed
+REQ-1273,Request submitted,2026-11-28T23:34:00.000Z,Finance,25,15,completed
+REQ-1273,Manager review,2026-11-29T21:53:00.000Z,Finance,55,33,completed
+REQ-1273,Finance approval,2026-11-30T02:42:00.000Z,Finance,21,12.6,completed
+REQ-1273,Fulfillment,2026-11-30T09:47:00.000Z,Finance,221,154.7,completed
+REQ-1273,Closed,2026-11-30T10:37:00.000Z,Finance,11,6.6,completed
+REQ-1274,Request submitted,2026-11-29T01:56:00.000Z,Operations,28,16.8,completed
+REQ-1274,Manager review,2026-11-29T07:53:00.000Z,Operations,43,25.8,completed
+REQ-1274,Finance approval,2026-12-01T09:40:00.000Z,Operations,20,12,completed
+REQ-1274,Fulfillment,2026-12-01T17:57:00.000Z,Operations,144,100.8,completed
+REQ-1274,Closed,2026-12-01T19:20:00.000Z,Operations,14,8.4,completed
+REQ-1275,Request submitted,2026-11-29T13:47:00.000Z,IT,43,25.8,completed
+REQ-1275,Manager review,2026-11-30T14:40:00.000Z,IT,64,38.4,completed
+REQ-1275,Finance approval,2026-12-01T00:40:00.000Z,IT,20,12,completed
+REQ-1275,Fulfillment,2026-12-01T08:23:00.000Z,IT,202,141.4,completed
+REQ-1275,Closed,2026-12-01T09:45:00.000Z,IT,17,10.2,completed
+REQ-1276,Request submitted,2026-11-29T17:18:00.000Z,Procurement,29,17.4,completed
+REQ-1276,Manager review,2026-11-30T03:16:00.000Z,Procurement,60,36,completed
+REQ-1276,Finance approval,2026-12-01T02:40:00.000Z,Procurement,32,19.2,completed
+REQ-1276,Fulfillment,2026-12-01T06:34:00.000Z,Procurement,182,127.4,completed
+REQ-1276,Closed,2026-12-01T07:05:00.000Z,Procurement,8,4.8,completed
+REQ-1277,Request submitted,2026-11-29T20:54:00.000Z,Finance,22,13.2,completed
+REQ-1277,Manager review,2026-11-30T04:07:00.000Z,Finance,72,43.2,completed
+REQ-1277,Finance approval,2026-11-30T15:58:00.000Z,Finance,34,20.4,completed
+REQ-1277,Fulfillment,2026-12-01T00:53:00.000Z,Finance,190,133,completed
+REQ-1277,Closed,2026-12-01T02:32:00.000Z,Finance,16,9.6,completed
+REQ-1278,Request submitted,2026-11-29T20:36:00.000Z,Operations,43,25.8,completed
+REQ-1278,Manager review,2026-12-01T04:24:00.000Z,Operations,60,36,completed
+REQ-1278,Finance approval,2026-12-02T02:56:00.000Z,Operations,25,15,completed
+REQ-1278,Fulfillment,2026-12-02T07:27:00.000Z,Operations,144,100.8,completed
+REQ-1278,Closed,2026-12-02T09:29:00.000Z,Operations,9,5.4,completed
+REQ-1279,Request submitted,2026-11-29T23:30:00.000Z,IT,24,14.4,completed
+REQ-1279,Manager review,2026-11-30T05:44:00.000Z,IT,46,27.6,completed
+REQ-1279,Finance approval,2026-12-01T15:31:00.000Z,IT,31,18.6,pending
+REQ-1280,Request submitted,2026-11-30T03:36:00.000Z,Procurement,20,12,completed
+REQ-1280,Manager review,2026-12-01T01:44:00.000Z,Procurement,39,23.4,completed
+REQ-1280,Finance approval,2026-12-02T04:49:00.000Z,Procurement,40,24,completed
+REQ-1280,Fulfillment,2026-12-02T09:21:00.000Z,Procurement,218,152.6,completed
+REQ-1280,Closed,2026-12-02T09:44:00.000Z,Procurement,15,9,completed
